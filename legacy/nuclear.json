@@ -1,0 +1,442 @@
+[
+  {
+    "id": 17,
+    "question": "What is a magic nucleus? Give three examples of nuclei that are doubly magic",
+    "hint": "closed nucleon shells -- 4He, 16Oxygen, 208Pb, 40Ca",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 19,
+    "question": "How do we know of the three-body nuclear force?",
+    "hint": "Stability of Helium-3",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 39,
+    "question": "Why do muons travel significant distances even in dense materials such as iron?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 62,
+    "question": "What is the proportionality between the matrix element squared and the coupling constant in the following diagram?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 65,
+    "question": "The squared matrix element for the s-channel for e+e- -> mu+mu is (equation). Using this info, determine the squared matrix element for the t-channel eq -> eq process",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 124,
+    "question": "What is the pp cycle?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 219,
+    "question": "What is infinite nuclear matter?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 221,
+    "question": "What does the nuclear potential for protons look like? And for neutrons?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 222,
+    "question": "Sketch the binding energy per nucleon vs A. Explain the basic features.",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 227,
+    "question": "Explain the shell model. Who first developed it? What is a magic number? Name the first five magic numbers",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 258,
+    "question": "All the elements from iron up to uranium are made in supernovae. What is different about the elements past iron that results in the fact that they cannot be made as stars burn?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 259,
+    "question": "The R-process models do a very good job of describing the creation of elements in supernovae explosions up to Uranium. What's the R process?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 261,
+    "question": "What is the liquid drop model? How does the phenomenology of the liquid drop model map onto the terms of the semi-empirical mass formula?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 264,
+    "question": "How does a nuclear reactor work?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 288,
+    "question": "What is the relativistic Fermi Gas model?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 289,
+    "question": "Explain the Quantum Mechanical origin of the Fermi momentum. How is the Fermi energy related to the Fermi momentum? What is a typical value of k Fermi?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 290,
+    "question": "How do we know the Fermi momentum is real? Describe and experiment that this will affect",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 304,
+    "question": "What are some fundamental questions that can be potentially addressed by studying supernova nu? How many supernovae do we expect per century in our galaxy? When was the last one?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 305,
+    "question": "In heavy ion collisions certain ideas come up: What is centrality? What are participants and spectators? What is rapidity?",
+    "hint": "",
+    "category": "Heavy Ions & QGP"
+  },
+  {
+    "id": 308,
+    "question": "How does dp/p depend on the momentum of charged particles tracked in a B field in air? And in Iron?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 324,
+    "question": "Draw the QGP phase diagram",
+    "hint": "",
+    "category": "Heavy Ions & QGP"
+  },
+  {
+    "id": 330,
+    "question": "What do we mean when we talk about BBN? Which isotopes were created in BBN? More or less, how good are our BBN predictions? Do they agree with experiments? What type of experiments?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 349,
+    "question": "How is carbon 12 produced in stars? What is the Hoyle resonance?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 392,
+    "question": "Use isospin invariance to show that sigma(pp->Pi+d)/sigma(np->Pi0d)=2",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 399,
+    "question": "What are the energies of the first two excited states of the deuteron?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 400,
+    "question": "Can the deuteron have a P (l=1) component in its wavefunction? Why?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 401,
+    "question": "Is the deuteron in an S-state? How do we know?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 402,
+    "question": "What is the J^P of 40Ca? What about the first excited state?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 403,
+    "question": "Mention and describe some vibrational modes for spherical nuclei",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 407,
+    "question": "What is the energy of alpha particles in a typical alpha decay?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 418,
+    "question": "How do you study collective motion effects in heavy-ion collisions?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 419,
+    "question": "How is the QGP shear viscosity determined? Why is the result striking?",
+    "hint": "",
+    "category": "Heavy Ions & QGP"
+  },
+  {
+    "id": 420,
+    "question": "What are the near- and away-side ridges in heavy-ion collisions?",
+    "hint": "",
+    "category": "Heavy Ions & QGP"
+  },
+  {
+    "id": 421,
+    "question": "Which part of the QGP phase diagram is explored at LHC? How can regions at greater baryon chemical potential be analyzed?",
+    "hint": "",
+    "category": "Heavy Ions & QGP"
+  },
+  {
+    "id": 422,
+    "question": "Mention two of the effects predicted if a QGP were formed. What is the nuclear modification factor R_AA? Plot R_AA as a function of number of participants",
+    "hint": "",
+    "category": "Heavy Ions & QGP"
+  },
+  {
+    "id": 453,
+    "question": "What are short-range correlations?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 454,
+    "question": "Describe a few methods that can be used to enrich Uranium.",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 455,
+    "question": "In heavy ion collisions, what is glasma?",
+    "hint": "",
+    "category": "Heavy Ions & QGP"
+  },
+  {
+    "id": 463,
+    "question": "Describe how to obtain the Equation of State (EOS) of nuclear matter.Describe the main experiments used to constrain the EOS",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 464,
+    "question": "What is the connection between the radius of a neutron star and the EOS?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 468,
+    "question": "Explain why binding energies are useful to understand the origin of elements in the universe.",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 469,
+    "question": "Describe the main concepts used to create unstable nuclei.",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 492,
+    "question": "What is the approximate formula for the nuclear radius? Why is this not generally correct (think about adding more neutrons to a Z)?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 493,
+    "question": "What is the average nuclear density?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 495,
+    "question": "Draw the nuclear potential between nucleons, and label its three primary components as functions of separation r. Why is it repulsive at small r? Does it look the same for bound nucleons?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 496,
+    "question": "What are the lowest nonvanishing orders of electric and magnetic moments of nuclei?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 497,
+    "question": "What are zero-coupled pairs? What are their L and S? How do they contribute to the magnetic moment of the nucleus?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 498,
+    "question": "What are the Schmidt lines?",
+    "hint": "Single particle model predicitons for the magnetic dipole moment of odd-nuclei. since j = l +- 1/2 for the one particle, we have two possible values for each value of l. Real nuclei end up roughly in between these two bounds.",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 499,
+    "question": "What is the spin of the GS of even-even nuclei? What does this imply regarding pairing interactions?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 500,
+    "question": "Briefly describe how alpha particles escape the nucleus' binding energy. For which A does alpha decay become favorable?",
+    "hint": "A > 150",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 502,
+    "question": "What is a typical fission reaction chain?",
+    "hint": "n + 235U -> 236U -> 92Kr + 142Ba + 2n + 200 MeV",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 503,
+    "question": "Write down the nuclear transition matrix element formula, including the angular momentum selection rule.",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 504,
+    "question": "What are the 3 selection rules for EM transitions in nuclei?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 505,
+    "question": "What is the dominant decay mode for lighter nuclei and why?",
+    "hint": "EM transitions, nucleon emission requires too much energy",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 506,
+    "question": "What is a giant resonance?",
+    "hint": "",
+    "category": "Nuclear Structure",
+    "expected_answer": "Collective oscillation of nucleons in the nucleus, order ~10 MeV.\nThey can't be explained by single-particle behaviours. So they come from collective forces, but they dont vary much with nuclear structure.\nCan be excited by photons or hadrons. Characterized by a large cross-section and a broad width."
+  },
+  {
+    "id": 507,
+    "question": "Describe the rotational model of nuclei. Where are spherical and deformed nuclei preferred?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 508,
+    "question": "What are some of the specal properties of closed shell nuclei?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 509,
+    "question": "What is the single particle basis for nuclei? How does this lead to magic numbers? List the magic numbers.",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 510,
+    "question": "What is the Hartree-Fock method?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 511,
+    "question": "How can you form compound nuclei? At what energies can you do this? What does the cross section as a function of energy look like?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 512,
+    "question": "What is a direct reaction?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 513,
+    "question": "How can you study nucleon-nucleon potential?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 515,
+    "question": "How can you make neutron-rich nuclei? proton-rich ones?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 516,
+    "question": "Describe the 3 possible types of heavy ions reactions.",
+    "hint": "",
+    "category": "Heavy Ions & QGP"
+  },
+  {
+    "id": 517,
+    "question": "Describe stellar nucleosynthesis.",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 518,
+    "question": "The average T in the Sun's core is far below the energy needed to overcome the Coloumb barrier for fusion. How's it possible that fusion does happen then?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 519,
+    "question": "What are the PP chains? The CNO cycle? What is produced in each?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 520,
+    "question": "After all the Hydrogen is burned what happens? Describe the evolution of the life of a star.",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 522,
+    "question": "What is explosive nucelosynthesis in supernovae?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 523,
+    "question": "Why did BBN not produce anything beyond Li (in any significant quantities)? and why did it produce so much 4He?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 526,
+    "question": "How are elements heavier than iron produced and where?",
+    "hint": "",
+    "category": "Nuclear Astro & Reactions"
+  },
+  {
+    "id": 527,
+    "question": "What's your favorite isotope? Mine is potassium 40. It's 5+ and decays to 0+. Is potassium long lived? Explain your reasoning?",
+    "hint": "",
+    "category": "Nuclear Structure"
+  },
+  {
+    "id": 531,
+    "question": "What is a giant dipole resonance?",
+    "hint": "Collectivity.",
+    "category": "Custom",
+    "expected_answer": "The giant dipole resonance (GDR) is a collective motion of p and n where both act like incompressible fluids.\n10-25 MeVs and it does not decay to gamma but to nucleon separation energies."
+  }
+]

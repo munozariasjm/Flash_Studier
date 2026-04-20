@@ -1,0 +1,2230 @@
+[
+  {
+    "id": 1,
+    "question": "Evidence for the existence of color"
+  },
+  {
+    "id": 2,
+    "question": "Evidence for the existence of gluons"
+  },
+  {
+    "id": 3,
+    "question": "Evidence for SU(3) symmetry in QCD"
+  },
+  {
+    "id": 4,
+    "question": "Hadronic decay of tau lepton [follow up: why does tau prefer to decay to two pions, instead of one?]"
+  },
+  {
+    "id": 5,
+    "question": "Difference between LO diagram and interference between LO and NLO diagrams"
+  },
+  {
+    "id": 6,
+    "question": "Why is the electronic decay of the pion suppressed?"
+  },
+  {
+    "id": 7,
+    "question": "What is the Drell-Yan process?"
+  },
+  {
+    "id": 8,
+    "question": "How do we know that parity is violated in the weak interaction? Describe Wu's experiment."
+  },
+  {
+    "id": 9,
+    "question": "Why is the strong interaction decay rho to pi+pi- allowed whereas eta to pi+pi- is not?"
+  },
+  {
+    "id": 10,
+    "question": "Describe the solar neutrino problem"
+  },
+  {
+    "id": 11,
+    "question": "The Z boson couples to both left- and right-handed chiral states… but not equally. Why?"
+  },
+  {
+    "id": 12,
+    "question": "The dimensionless coupling constant of the weak interaction is greater than that of the electromagnetic interaction. Then, why do we call the weak interaction weak?"
+  },
+  {
+    "id": 13,
+    "question": "Why do neutrino oscillations imply non-zero neutrino masses?"
+  },
+  {
+    "id": 14,
+    "question": "Why can't pions decay via QCD (the strong interaction)?"
+  },
+  {
+    "id": 15,
+    "question": "You have 4 cookies which are sources. You have to swallow one, put one in your pocket, hold one at arm's length, and throw one away. How do you choose?"
+  },
+  {
+    "id": 16,
+    "question": "What's an auger electron?"
+  },
+  {
+    "id": 17,
+    "question": "What is a magic nucleus? Give three examples of nuclei that are doubly magic"
+  },
+  {
+    "id": 18,
+    "question": "How do we know there are no galaxies or regions of space dominated by anti-matter?"
+  },
+  {
+    "id": 19,
+    "question": "How do we know of the three-body nuclear force?"
+  },
+  {
+    "id": 20,
+    "question": "What is a compensating calorimeter?"
+  },
+  {
+    "id": 21,
+    "question": "Draw the dE/dx curve"
+  },
+  {
+    "id": 22,
+    "question": "What is the radiation length?"
+  },
+  {
+    "id": 23,
+    "question": "Describe the running of the coupling constants"
+  },
+  {
+    "id": 24,
+    "question": "Draw the proton parton distribution functions at Q2 = 10 GeV2"
+  },
+  {
+    "id": 25,
+    "question": "What are the parameters of the standard model?"
+  },
+  {
+    "id": 26,
+    "question": "How do we know how many \"active\" neutrinos there are?"
+  },
+  {
+    "id": 27,
+    "question": "What is the Cabibbo hypothesis? Why was it introduced?"
+  },
+  {
+    "id": 28,
+    "question": "Write down the QCD lagrangian and explain its terms"
+  },
+  {
+    "id": 29,
+    "question": "What is asymptotic freedom?"
+  },
+  {
+    "id": 30,
+    "question": "Do all quarks hadronize?"
+  },
+  {
+    "id": 31,
+    "question": "Explain what fragmentation functions are"
+  },
+  {
+    "id": 32,
+    "question": "Define a jet"
+  },
+  {
+    "id": 33,
+    "question": "Give the masses and spins of the known gauge bosons and the higgs boson"
+  },
+  {
+    "id": 34,
+    "question": "What are the charges associated with the different interactions?"
+  },
+  {
+    "id": 35,
+    "question": "What is the QED coupling strength?"
+  },
+  {
+    "id": 36,
+    "question": "Name three stable hadrons"
+  },
+  {
+    "id": 37,
+    "question": "Give a consequence of the strong coupling constant being > the QED coupling constant"
+  },
+  {
+    "id": 38,
+    "question": "If weak decay modes are suppresses (…) why do more particles decay via the weak interaction?"
+  },
+  {
+    "id": 39,
+    "question": "Why do muons travel significant distances even in dense materials such as iron?"
+  },
+  {
+    "id": 40,
+    "question": "How does the rate of ionization energy loss (dE/dx) depend on the material?"
+  },
+  {
+    "id": 41,
+    "question": "How do electrons in a high energy experiment interact with the detector?"
+  },
+  {
+    "id": 42,
+    "question": "Why isn't Bremsstrahlung as important to other particles as it is for electrons?"
+  },
+  {
+    "id": 43,
+    "question": "How do photons interact with matter?"
+  },
+  {
+    "id": 44,
+    "question": "Describe an electromagnetic shower"
+  },
+  {
+    "id": 45,
+    "question": "Describe hadronic showers"
+  },
+  {
+    "id": 46,
+    "question": "Stable particles can be detected in particle detectors. Most unstables particles decay before (…) detected. What unstable particles live long enough to be detected?"
+  },
+  {
+    "id": 47,
+    "question": "What's the signature of different particles in a detector?"
+  },
+  {
+    "id": 48,
+    "question": "Describe the approximate particle content of a jet"
+  },
+  {
+    "id": 49,
+    "question": "Describe B-tagging"
+  },
+  {
+    "id": 50,
+    "question": "What are the two most important features of an acccelerator?"
+  },
+  {
+    "id": 51,
+    "question": "List some collider particle accelerators"
+  },
+  {
+    "id": 52,
+    "question": "Define and describe the Mandelstam variables"
+  },
+  {
+    "id": 53,
+    "question": "Write down Fermi's golden rule and explain its parts"
+  },
+  {
+    "id": 54,
+    "question": "What's the relationship between partial decay rate, total decay rate, lifetime, and branching ratio?"
+  },
+  {
+    "id": 55,
+    "question": "Is the Schrödinger equation Lorentz invariant? Why?"
+  },
+  {
+    "id": 56,
+    "question": "Why do we know that the Dirac matrices have to be at least 4x4?"
+  },
+  {
+    "id": 57,
+    "question": "What is the Weyls fermion?"
+  },
+  {
+    "id": 58,
+    "question": "What is the QED Feynman-Stückelberg interpretation?"
+  },
+  {
+    "id": 59,
+    "question": "What is charge conjugation"
+  },
+  {
+    "id": 60,
+    "question": "What is helicity?"
+  },
+  {
+    "id": 61,
+    "question": "What is parity?"
+  },
+  {
+    "id": 62,
+    "question": "What is the proportionality between the matrix element squared and the coupling constant in the following diagram?"
+  },
+  {
+    "id": 63,
+    "question": "What is the lowest order e+e- -> mu+mu- differential cross section?"
+  },
+  {
+    "id": 64,
+    "question": "Define chirality"
+  },
+  {
+    "id": 65,
+    "question": "The squared matrix element for the s-channel for e+e- -> mu+mu is (equation). Using this info, determine the squared matrix element for the t-channel eq -> eq process"
+  },
+  {
+    "id": 66,
+    "question": "Briefly talk about crossing symmetry"
+  },
+  {
+    "id": 67,
+    "question": "Qualitatively, describe electron-proton scattering at different electron energies"
+  },
+  {
+    "id": 68,
+    "question": "How are the Rutherford and Mott scattering cross sections similar? How are they different?"
+  },
+  {
+    "id": 69,
+    "question": "Define form factor"
+  },
+  {
+    "id": 70,
+    "question": "In a scattering inclusive experiment, how do we know we had elastic scattering off a proton?"
+  },
+  {
+    "id": 71,
+    "question": "Given the differential e-p (relativistic e, p at rest) cross section, how is this expression different from the Mott scattering cross section?"
+  },
+  {
+    "id": 72,
+    "question": "What is the Rosenbluth formula?"
+  },
+  {
+    "id": 73,
+    "question": "How can Ge and Gm be measured?"
+  },
+  {
+    "id": 74,
+    "question": "How does the e-p elastic cross section behave for large Q2?"
+  },
+  {
+    "id": 75,
+    "question": "In inelastic scattering, what is W?"
+  },
+  {
+    "id": 76,
+    "question": "Draw the inclusive e-A cross section as a function of transfer energy"
+  },
+  {
+    "id": 77,
+    "question": "How do we know that in DIS, the scattering occurs from point-like entities within the proton?"
+  },
+  {
+    "id": 78,
+    "question": "How can we get the inelastic scattering cross section from the Ronsenbluth formula?"
+  },
+  {
+    "id": 79,
+    "question": "What is Bjorken scaling?"
+  },
+  {
+    "id": 80,
+    "question": "Show that, for elastic scattering, xB = 1."
+  },
+  {
+    "id": 81,
+    "question": "Describe the parton model"
+  },
+  {
+    "id": 82,
+    "question": "What are the parton distribution functions (PDFs)?"
+  },
+  {
+    "id": 83,
+    "question": "How are the PDFs and the structure functions related in DIS?"
+  },
+  {
+    "id": 84,
+    "question": "Why is the sea of quarks and anti-quarks produced at low values of xB?"
+  },
+  {
+    "id": 85,
+    "question": "How can we measure the momentum fractions carried by up- and anti-up quarks, and down- and anti-down quarks?"
+  },
+  {
+    "id": 86,
+    "question": "Oposite to the expectation dv(x)/uv(x) -> 1 as x -> 1 in the proton, measurements show  dv(x)/uv(x) -> 0 as x -> 1. How can this be explained?"
+  },
+  {
+    "id": 87,
+    "question": "Draw a qualitative plot of the structure functions as a function of Q2 for several x values"
+  },
+  {
+    "id": 88,
+    "question": "Write down the overall wavefunction for a bound qqq state, accounting for all degrees of freedom"
+  },
+  {
+    "id": 89,
+    "question": "What are the Gell-Mann matrices?"
+  },
+  {
+    "id": 90,
+    "question": "The multiplet structure for combining a q (quark) and an anti-q decomposes into an octet and a singlet. That's the physical significance of the singlet state?"
+  },
+  {
+    "id": 91,
+    "question": "What are pseudoscalar and vector mesons?"
+  },
+  {
+    "id": 92,
+    "question": "Why aren't all l=0, s=0 meson masses equal?"
+  },
+  {
+    "id": 93,
+    "question": "Why are the vector mesons more masive than their pseudoscalar counterpart?"
+  },
+  {
+    "id": 94,
+    "question": "Where does the mass of the proton come from?"
+  },
+  {
+    "id": 95,
+    "question": "Why can't the SU(3) flavor symmetry be extended to a SU(4) flavor symmetry?"
+  },
+  {
+    "id": 96,
+    "question": "What does it mean that QCD is a non-abelian gauge theory?"
+  },
+  {
+    "id": 97,
+    "question": "Is the SU(3) color symmetry an approximation as the SU(3) flavor symmetry is?"
+  },
+  {
+    "id": 98,
+    "question": "Establish an analogy between QED and QCD"
+  },
+  {
+    "id": 99,
+    "question": "Why are there only 8 (instead of 9) gluons?"
+  },
+  {
+    "id": 100,
+    "question": "What is color confinement?"
+  },
+  {
+    "id": 101,
+    "question": "Can gluons be found by themselves? What about if QCD had U(3) (instead of SU(3)) symmetry?"
+  },
+  {
+    "id": 102,
+    "question": "How do we know that objects such as q q, q q q-bar, or q q-bar q-bar don't exist in nature?"
+  },
+  {
+    "id": 103,
+    "question": "Write down the color wavefunctions for mesons and baryons"
+  },
+  {
+    "id": 104,
+    "question": "Are pentaquark systems allowed by color confinement?"
+  },
+  {
+    "id": 105,
+    "question": "Mention a few ways in which alpha_s can be measured"
+  },
+  {
+    "id": 106,
+    "question": "Why can we consider that Deep Inelasic Scattering at high q^2 considers quarks to be quasi-free?"
+  },
+  {
+    "id": 107,
+    "question": "What is a color factor?"
+  },
+  {
+    "id": 108,
+    "question": "What is the value of the color factor C(rb->bg)? Why?"
+  },
+  {
+    "id": 109,
+    "question": "Explain the difference between scalars, vectors, pseudovectors, and pseudoscalars, and their relationship to parity"
+  },
+  {
+    "id": 110,
+    "question": "How can we explain parity violations in the weak interaction?"
+  },
+  {
+    "id": 111,
+    "question": "How do we know that the weak current is different from that of QED and QCD?"
+  },
+  {
+    "id": 112,
+    "question": "Why don't right-handed particles participate in the charged current weak interaction?"
+  },
+  {
+    "id": 113,
+    "question": "Describe the Fermi contact interaction"
+  },
+  {
+    "id": 114,
+    "question": "How do we determine the weak coupling constant?"
+  },
+  {
+    "id": 115,
+    "question": "How do we know experimentally of the V-A structure of the W-vertex?"
+  },
+  {
+    "id": 116,
+    "question": "How do we know that the strength of the weak interaction is the same for all lepton flavors?"
+  },
+  {
+    "id": 117,
+    "question": "How do you create a muon neutrino beam?"
+  },
+  {
+    "id": 118,
+    "question": "List the types of neutrino scattering"
+  },
+  {
+    "id": 119,
+    "question": "Is the nu q cross section equal to the anti-nu q cross section? Why?"
+  },
+  {
+    "id": 120,
+    "question": "What are the four nu-mu or anti-nu-mu - light nucleon constituent interactions?"
+  },
+  {
+    "id": 121,
+    "question": "How can we measure the anti-quark content of protons and neutrons in neutrino experiments"
+  },
+  {
+    "id": 122,
+    "question": "What is the Gross-Llewellyn-Smith sum rule?"
+  },
+  {
+    "id": 123,
+    "question": "How can you experimentally distinguish between neutral current QED ep scattering events and charged current ep events?"
+  },
+  {
+    "id": 124,
+    "question": "What is the pp cycle?"
+  },
+  {
+    "id": 125,
+    "question": "Are solar neutrino experiments based on neutrinos from the pp cycle? why?"
+  },
+  {
+    "id": 126,
+    "question": "Describe the SNO experiment."
+  },
+  {
+    "id": 127,
+    "question": "How do we get from mass eigenstates to weak eigenstates for neutrinos?"
+  },
+  {
+    "id": 128,
+    "question": "In the case of two-flavor neutrino oscillations, derive the probability ve-vmu.\n"
+  },
+  {
+    "id": 129,
+    "question": "How are the three weak eigenstates related to the three mass eigenstates in neutrino oscillations?"
+  },
+  {
+    "id": 130,
+    "question": "What are the two possible neutrino mass hierarchy?"
+  },
+  {
+    "id": 131,
+    "question": "Why do we expect CP violation in the weak sector?"
+  },
+  {
+    "id": 132,
+    "question": "Is CPT violated in the weak interaction?"
+  },
+  {
+    "id": 133,
+    "question": "How do we know that time reversal symmetry holds in QED and QCD?"
+  },
+  {
+    "id": 134,
+    "question": "Describe a consequence of CPT symmetry"
+  },
+  {
+    "id": 135,
+    "question": "Why do the imaginary components of the PMNS matrix provide a possible source of CP violation in the standard model?"
+  },
+  {
+    "id": 136,
+    "question": "What happens if you apply CP operation to nu_e - nu_mu? What about CPT?"
+  },
+  {
+    "id": 137,
+    "question": "How many parameters are needed to describe the PMNS matrix?"
+  },
+  {
+    "id": 138,
+    "question": "Have all 4 PMNS parameters been measured? If so, how? Describe briefly what measurment was done."
+  },
+  {
+    "id": 139,
+    "question": "Through which interaction can neutrinos be detected in an experiment?"
+  },
+  {
+    "id": 140,
+    "question": "How do we study reactor neutrinos?"
+  },
+  {
+    "id": 141,
+    "question": "Has CP violation been observed? If yes, why do we keep looking for more CP violating sources?"
+  },
+  {
+    "id": 142,
+    "question": "Why does CP violation imply matter-antimatter asymmetry?"
+  },
+  {
+    "id": 143,
+    "question": "What is the CKM matrix?"
+  },
+  {
+    "id": 144,
+    "question": "How many independent parameters are there in the CKM matrix?"
+  },
+  {
+    "id": 145,
+    "question": "Why are the weak interactions of quarks of different generations suppressed compared to those of the same generation?"
+  },
+  {
+    "id": 146,
+    "question": "How can the the complex phase in the CKM matrix be measured?"
+  },
+  {
+    "id": 147,
+    "question": "What is the Wolfenstein parametrization?"
+  },
+  {
+    "id": 148,
+    "question": "Describe Kaon mixing."
+  },
+  {
+    "id": 149,
+    "question": "Why do K_s and K_l have different lifetimes?"
+  },
+  {
+    "id": 150,
+    "question": "Where was CP violation observed for the first time?"
+  },
+  {
+    "id": 151,
+    "question": "What does strangeness oscillation mean?"
+  },
+  {
+    "id": 152,
+    "question": "How can we study Kaon oscillations?"
+  },
+  {
+    "id": 153,
+    "question": "What does B-meson oscillation mean?"
+  },
+  {
+    "id": 154,
+    "question": "How do we measure CP violation in the neutral B-meson system? (BaBar and Belle experiments)"
+  },
+  {
+    "id": 155,
+    "question": "What are the three ways in which CP violation can be observed?"
+  },
+  {
+    "id": 156,
+    "question": "How can the unitary properties of the CKM matrix be used to constrain the values of eta and rho in the Wolfenstein parametrization?"
+  },
+  {
+    "id": 157,
+    "question": "How can we accommodate CP violation in the standard model?"
+  },
+  {
+    "id": 158,
+    "question": "How does the W boson decay?"
+  },
+  {
+    "id": 159,
+    "question": "Why do parton distribution functions for quarks decrease as Q2 is increased?"
+  },
+  {
+    "id": 160,
+    "question": "How do we know that the Z boson needs to be included in the e+e- -> W+W- cross section?"
+  },
+  {
+    "id": 161,
+    "question": "Describe the weak interaction gauge group"
+  },
+  {
+    "id": 162,
+    "question": "What is the meaning of the weak mixing angle?"
+  },
+  {
+    "id": 163,
+    "question": "How does the Z boson decay?"
+  },
+  {
+    "id": 164,
+    "question": "Can the photon in any QED process be replaced with a Z boson? Why?"
+  },
+  {
+    "id": 165,
+    "question": "Draw and describe the e+e- -> q-qbar cross section as a function of c.m. energy."
+  },
+  {
+    "id": 166,
+    "question": "The mass of the Z boson is known very precisely. What were some of the sources of systematic uncertainties that LEP had to look out for?"
+  },
+  {
+    "id": 167,
+    "question": "Does the determination of number of neutrino generation from the decay of the Z boson completely rule out a 4th generation?"
+  },
+  {
+    "id": 168,
+    "question": "How can the Weinberg mixing angle be determined experimentally"
+  },
+  {
+    "id": 169,
+    "question": "How do W bosons decay and what are the topologies of these decays in an experiment?"
+  },
+  {
+    "id": 170,
+    "question": "How does the top quark decay?"
+  },
+  {
+    "id": 171,
+    "question": "Do t-t_bar hadronize?"
+  },
+  {
+    "id": 172,
+    "question": "What problem does the introduction of the Higgs boson solve?"
+  },
+  {
+    "id": 173,
+    "question": "What is spontaneous symmetry breaking?"
+  },
+  {
+    "id": 174,
+    "question": "What are the constituent masses of quarks? Why do I say \"constituent\" masses? What other kinds of quark masses are there?"
+  },
+  {
+    "id": 175,
+    "question": "What is the mass of each of the bosons? (W,Z,H)"
+  },
+  {
+    "id": 176,
+    "question": "Discuss what it means for a theory to respect parity. Describe C.S. Wu's parity violation experiment."
+  },
+  {
+    "id": 177,
+    "question": "What is Fermi's golden rule? Can you describe the meaning of the different components of the equation?"
+  },
+  {
+    "id": 178,
+    "question": "Why don't we discuss top mesons? Every other quark forms a meson. Explain."
+  },
+  {
+    "id": 179,
+    "question": "Masses of all charged leptons"
+  },
+  {
+    "id": 180,
+    "question": "Does rho decay into two pions? Why or why not?"
+  },
+  {
+    "id": 181,
+    "question": "Pions have -1 parity. But pi-0 decays into two photons. How can you explain this?"
+  },
+  {
+    "id": 182,
+    "question": "What does it mean that the relative angular momentum must correspond to the statistical nature of the particle?"
+  },
+  {
+    "id": 183,
+    "question": "Consider a Hydrogen target in a proton beam. What is the minimum beam energy to produce an anti-proton?"
+  },
+  {
+    "id": 184,
+    "question": "Order these detectors in terms of time response: Silicon, Plastic Scintillator, Drift chamber"
+  },
+  {
+    "id": 185,
+    "question": "Explain how a PMT works. What is a stage? What's a typical number of stages? What's a typical gain?"
+  },
+  {
+    "id": 186,
+    "question": "In what energy range does Compton scattering dominate the photon-matter interaction? What dominates at lower and higher energies? How does this depend on the material?"
+  },
+  {
+    "id": 187,
+    "question": "What is transition radiation? How are transition radiation detectors designed? Can you briefly describe the AMS TRD?"
+  },
+  {
+    "id": 188,
+    "question": "What is the source of light produced by electrons traversing a lead glass calorimeter?"
+  },
+  {
+    "id": 189,
+    "question": "What is meant by a MIP?"
+  },
+  {
+    "id": 190,
+    "question": "How does a silicon detector work? What's the advantage over a drift chamber? What is a big drawback? What experiment has more silicon in it than any other?"
+  },
+  {
+    "id": 191,
+    "question": "A MIP traverses a silicon detector. How many electrons will be liberated?"
+  },
+  {
+    "id": 192,
+    "question": "What determines the lateral development of electromagnetic and hadronic showers?"
+  },
+  {
+    "id": 193,
+    "question": "What is luminosity? Write down the formula and explain the terms. How is it measured at LHC?"
+  },
+  {
+    "id": 194,
+    "question": "Describe how ionization detectors work."
+  },
+  {
+    "id": 195,
+    "question": "Describe three types of ionization mechanisms."
+  },
+  {
+    "id": 196,
+    "question": "A MIT traverses a 2.5 cm thick drift chamber filled with argon-isobutane. How many ionized electrons result?"
+  },
+  {
+    "id": 197,
+    "question": "What is the typical drift velocity for electrons in a drift chamber?"
+  },
+  {
+    "id": 198,
+    "question": "What happens when electrons get close to the wire in a drift chamber?"
+  },
+  {
+    "id": 199,
+    "question": "What is the first townsend coefficient?"
+  },
+  {
+    "id": 200,
+    "question": "In ionization detectors, argon-isobutane is used. What is the purpose of argon and isobutane? What gets added to make this a magic gas? Name other magic gases"
+  },
+  {
+    "id": 201,
+    "question": "What is a multi-wire proportional chamber (MWPC)?"
+  },
+  {
+    "id": 202,
+    "question": "How does a drift chamber work? Aside from statistics of the ionized electrons, what factors affect the resolution?"
+  },
+  {
+    "id": 203,
+    "question": "If the Higgs boson couples to mass, why is H->photon+photon the favored way to search for higgs decays?"
+  },
+  {
+    "id": 204,
+    "question": "What makes the H->photon+photon identifiable with so many backgrounds?"
+  },
+  {
+    "id": 205,
+    "question": "How did we know where to look for the Higgs boson at LHC? What searches limited the mass of the H before we found it?"
+  },
+  {
+    "id": 206,
+    "question": "How do we know that we observed the Higgs boson and not something else?"
+  },
+  {
+    "id": 207,
+    "question": "H->mu+tau would be a very exciting signature. Why?"
+  },
+  {
+    "id": 208,
+    "question": "Derivation of neutrino oscillation probability (see page 67)"
+  },
+  {
+    "id": 209,
+    "question": "Describe what R = sigma(e+e- -> hadrons)/sigma(e+e- -> mu+mu-) determined. Draw this quantity as a function of c.m. energy"
+  },
+  {
+    "id": 210,
+    "question": "What is the mass of pi+, pi0, and the kaon. Also proton, neutron, and delta resonance"
+  },
+  {
+    "id": 211,
+    "question": "What is the OZI rule and how is it applied?"
+  },
+  {
+    "id": 212,
+    "question": "What is the OZI rule and how is it applied?"
+  },
+  {
+    "id": 213,
+    "question": "What accelerator has allowed the most precise measurements of the Z decay to date?"
+  },
+  {
+    "id": 214,
+    "question": "What is the molar mass of air?"
+  },
+  {
+    "id": 215,
+    "question": "Direct production of W and Z bosons was first observed at what collider? What is stochastic cooling?"
+  },
+  {
+    "id": 216,
+    "question": "Why does pi+ decays preferentially to muon-leptons? How suppressed is the decay to e and tau compared to that to mu?"
+  },
+  {
+    "id": 217,
+    "question": "What is the Yukawa potential? How does it enter our discussions of particle and nuclear physics?"
+  },
+  {
+    "id": 218,
+    "question": "Write down the Klein-Gordon and Dirac equations. What particles do they describe?"
+  },
+  {
+    "id": 219,
+    "question": "What is infinite nuclear matter?"
+  },
+  {
+    "id": 220,
+    "question": "Does a pion ever behave as a MIP? Can it ever be described by the Bethe-Bloch equation?"
+  },
+  {
+    "id": 221,
+    "question": "What does the nuclear potential for protons look like? And for neutrons?"
+  },
+  {
+    "id": 222,
+    "question": "Sketch the binding energy per nucleon vs A. Explain the basic features."
+  },
+  {
+    "id": 223,
+    "question": "Show that, in Deep Inelastic lepton-photon scattering, the fraction of momentum carried by the struck quark in the infinite momentum frame is x"
+  },
+  {
+    "id": 224,
+    "question": "What is a fragmentation function? How are they used?"
+  },
+  {
+    "id": 225,
+    "question": "Can you describe how alpha and alpha_s (coupling constants) vary with Q^2? Can you explain why the qualitative behavior is different?"
+  },
+  {
+    "id": 226,
+    "question": "What is the basic idea behind Lattice QCD calculations? Can you name an arena where LQCD calculations are promising?"
+  },
+  {
+    "id": 227,
+    "question": "Explain the shell model. Who first developed it? What is a magic number? Name the first five magic numbers"
+  },
+  {
+    "id": 228,
+    "question": "What is a free-electron laser?"
+  },
+  {
+    "id": 229,
+    "question": "What was the spin crisis? Is it still a crisis?"
+  },
+  {
+    "id": 230,
+    "question": "How can we create muonic hydrogen?"
+  },
+  {
+    "id": 231,
+    "question": "There are multiple ways to extract the radius of the proton. Name one or two."
+  },
+  {
+    "id": 232,
+    "question": "What is the proton-radius puzzle?"
+  },
+  {
+    "id": 233,
+    "question": "Draw Feynman diagrams for the following processes. How are these processes used today? Bhabha, Moller, Mott scattering, and Drell-Yan process."
+  },
+  {
+    "id": 234,
+    "question": "Discuss the MSW effect"
+  },
+  {
+    "id": 235,
+    "question": "Discuss neutrino-matter effects and how these effects can help us learn about the mass hierarchy"
+  },
+  {
+    "id": 236,
+    "question": "The connection between neutron decay and inverse beta decay means that since the neutron lifetime is well known, the inverse beta decay cross section is well known. Explain the connection"
+  },
+  {
+    "id": 237,
+    "question": "What were the two types of machines where J/Psi was discovered?"
+  },
+  {
+    "id": 238,
+    "question": "Give pros and cons of collider and fixed target experiments"
+  },
+  {
+    "id": 239,
+    "question": "What is the ratio of energy loss for protons and electrons by synchrotron radiation?"
+  },
+  {
+    "id": 240,
+    "question": "What is the cause of pile-up?"
+  },
+  {
+    "id": 241,
+    "question": "What is the relationship between resonance width and particle lifetime?"
+  },
+  {
+    "id": 242,
+    "question": "What is c*tau for pi+ and K+?"
+  },
+  {
+    "id": 243,
+    "question": "What is the fraction of 3GeV pions and kaons that decay in the 50m MiniBooNE beamline?"
+  },
+  {
+    "id": 244,
+    "question": "Describe leptonic Z decays. How do you determine the Z mass?"
+  },
+  {
+    "id": 245,
+    "question": "Describe leptonic W decays. How do you determine the W mass?"
+  },
+  {
+    "id": 246,
+    "question": "How to make a polarized proton beam?"
+  },
+  {
+    "id": 247,
+    "question": "Why does Stern-Gerlach separation not work on electrons?"
+  },
+  {
+    "id": 248,
+    "question": "How to make a polarized electron beam?"
+  },
+  {
+    "id": 249,
+    "question": "What is the GIM mechanism? Which decay (or lack of decay) was it introduced to explain? How does it explain the effect?"
+  },
+  {
+    "id": 250,
+    "question": "What is the ratio between Br(H-> bb_bar) and Br(H-> tau tau)"
+  },
+  {
+    "id": 251,
+    "question": "In direct Dark Matter searches, people are now worried about the neutrino floor. What is the neutrino floor?"
+  },
+  {
+    "id": 252,
+    "question": "What are three ways to detect Dark Matter?"
+  },
+  {
+    "id": 253,
+    "question": "Why do we think there is Dark Matter? Name two ways that indicate Dark Matter exists"
+  },
+  {
+    "id": 254,
+    "question": "What is the Cosmic Microwave Background (CMB)? What information does it give us?"
+  },
+  {
+    "id": 255,
+    "question": "What is an axion? How do you search for axions?"
+  },
+  {
+    "id": 256,
+    "question": "Describe how a gas electron multiplier (GEM) detector works"
+  },
+  {
+    "id": 257,
+    "question": "What is the difference between a Gamow-Teller and a Fermi transition in nuclear beta decay? What is an allowed vs. forbidden transition?"
+  },
+  {
+    "id": 258,
+    "question": "All the elements from iron up to uranium are made in supernovae. What is different about the elements past iron that results in the fact that they cannot be made as stars burn?"
+  },
+  {
+    "id": 259,
+    "question": "The R-process models do a very good job of describing the creation of elements in supernovae explosions up to Uranium. What's the R process?"
+  },
+  {
+    "id": 260,
+    "question": "Plot beta vs momentum for different particles"
+  },
+  {
+    "id": 261,
+    "question": "What is the liquid drop model? How does the phenomenology of the liquid drop model map onto the terms of the semi-empirical mass formula?"
+  },
+  {
+    "id": 262,
+    "question": "Write down a few standard model diagrams that contribute to muon g-2. Write down a BSM diagram that contributes"
+  },
+  {
+    "id": 263,
+    "question": "How is the muon g-2 measured? Is there an anomaly presently associated with g-2?"
+  },
+  {
+    "id": 264,
+    "question": "How does a nuclear reactor work?"
+  },
+  {
+    "id": 265,
+    "question": "What is the proton's weak charge? How is it related to sin^2 theta_W?"
+  },
+  {
+    "id": 266,
+    "question": "What is an exotic meson? Have any ever been found?"
+  },
+  {
+    "id": 267,
+    "question": "What are gluonic excitations and hybrid mesons?"
+  },
+  {
+    "id": 268,
+    "question": "Describe the GlueX experiment at Jlab"
+  },
+  {
+    "id": 269,
+    "question": "What is a Graviton? What is its spin and why? Why have we not seen them yet? How might we see them?"
+  },
+  {
+    "id": 270,
+    "question": "Missing Et is a signature for new physics at colliders. What is missing Et? What are three non-exotic issues in detectors that lead to apparent missing Et?"
+  },
+  {
+    "id": 271,
+    "question": "SUSY is a very popular BSM. What is the symmetry associated with supersymmetry? Name the SUSY partners"
+  },
+  {
+    "id": 272,
+    "question": "It was postulated that SUSY masses where close to the quark and lepton masses in order to solve the hierarchy problem. What is that problem and how does SUSY solve it?"
+  },
+  {
+    "id": 273,
+    "question": "The mu->e+photon decay violates lepton flavor. Why is this useful for BSM searches? Draw SM and BSM diagrams for the decay. Describe irreducible backgrounds"
+  },
+  {
+    "id": 274,
+    "question": "What is the physics motivation of DarkLight? What kind of beam is involved? How is the experiment laid out?"
+  },
+  {
+    "id": 275,
+    "question": "Describe the Olympus experiment. Where did it run? What beam and target did it use? What was the primary physics motivation?"
+  },
+  {
+    "id": 276,
+    "question": "What is Coherent nu scattering? Why might measurements of this be interesting? What's the signal? What's the most pernicious background?"
+  },
+  {
+    "id": 277,
+    "question": "Describe the LHCb detector. Why does It look like a fixed target experiment? Why is its design so different from ATLAS and CMS?"
+  },
+  {
+    "id": 278,
+    "question": "Why does the KL have such a long lifetime compared to the KS? How do you generate some KS from a pure KL beam? Physically, what's happening in this process?"
+  },
+  {
+    "id": 279,
+    "question": "The delta resonance is wide, the Pi0 resonance is narrow, and the Pi+ resonance is never even discussed. Explain"
+  },
+  {
+    "id": 280,
+    "question": "If I gave you the energies of two muons and the angle between them, what equation would you used to find the invariant mass?"
+  },
+  {
+    "id": 281,
+    "question": "What are the invariant masses of J/Psi and upsilon?"
+  },
+  {
+    "id": 282,
+    "question": "Draw the diagrams for neutral and charge current nu scattering. Why were neutral current events so difficult to demonstrate?"
+  },
+  {
+    "id": 283,
+    "question": "CP violation in mesons can occur through mixing or direct CP violation. Explain the difference. What is a penguin diagram?"
+  },
+  {
+    "id": 284,
+    "question": "What's a jet algorithm? How do the \"cone\" and kt algorithms work?"
+  },
+  {
+    "id": 285,
+    "question": "What is a majorana neutrino? How do we search for them? Explain why we find the idea of Majorana neutrinos compelling."
+  },
+  {
+    "id": 286,
+    "question": "The condensed matter community talks about majorana fermions. Compare and contrast their \"majorana fermions\" to ours"
+  },
+  {
+    "id": 287,
+    "question": "What are higher twist effects?"
+  },
+  {
+    "id": 288,
+    "question": "What is the relativistic Fermi Gas model?"
+  },
+  {
+    "id": 289,
+    "question": "Explain the Quantum Mechanical origin of the Fermi momentum. How is the Fermi energy related to the Fermi momentum? What is a typical value of k Fermi?"
+  },
+  {
+    "id": 290,
+    "question": "How do we know the Fermi momentum is real? Describe and experiment that this will affect"
+  },
+  {
+    "id": 291,
+    "question": "What are the pros and cons of a pp vs p-pbar colliders?"
+  },
+  {
+    "id": 292,
+    "question": "What are the pros and cons of a muon collider?"
+  },
+  {
+    "id": 293,
+    "question": "How does a TOF detector work? How good of a measurement can you obtain with today's TOF detector technologies?"
+  },
+  {
+    "id": 294,
+    "question": "I have pions and kaons with p = 2GeV and I measure TOF across 2m. If I can resolve 0.2ns differences, can I separate pions from kaons?"
+  },
+  {
+    "id": 295,
+    "question": "Find the maximum and minimum opening angles between the photons produced in the pi0->gamma-gamma decay if the pion energy = 10 GeV"
+  },
+  {
+    "id": 296,
+    "question": "A K0s is 60GeV in the lab frame. What is the largest opening angle in the lab frame of the two pions from the decay?"
+  },
+  {
+    "id": 297,
+    "question": "What is different about electrons that leads to a change in the Bethe-Bloch equation in order to describe their dE/dx distribution?"
+  },
+  {
+    "id": 298,
+    "question": "Does the electron have a MIP region?"
+  },
+  {
+    "id": 299,
+    "question": "Calculate the threshold for inverse muon decay to occur in the lab frame"
+  },
+  {
+    "id": 300,
+    "question": "What is the theory of large extra dimensions? How do you search for evidence of effects of LED in particle physics?"
+  },
+  {
+    "id": 301,
+    "question": "How do you make a Kaon decay at rest neutrino beam? Why is this a pure neutrino beam?"
+  },
+  {
+    "id": 302,
+    "question": "How do electrons, protons, neutrons end up with electric dipole moments? Is it very large? Why try to measure it? What new physics can affect this?"
+  },
+  {
+    "id": 303,
+    "question": "Describe the FRIB accelerator. The goals of experiments at FRIB are closely related to astrophysical questions. Can you describe an example?"
+  },
+  {
+    "id": 304,
+    "question": "What are some fundamental questions that can be potentially addressed by studying supernova nu? How many supernovae do we expect per century in our galaxy? When was the last one?"
+  },
+  {
+    "id": 305,
+    "question": "In heavy ion collisions certain ideas come up: What is centrality? What are participants and spectators? What is rapidity?"
+  },
+  {
+    "id": 306,
+    "question": "What can cause xBjorken>1?"
+  },
+  {
+    "id": 307,
+    "question": "Now that we have observed the Higgs boson, name some questions we are asking about this particle and why"
+  },
+  {
+    "id": 308,
+    "question": "How does dp/p depend on the momentum of charged particles tracked in a B field in air? And in Iron?"
+  },
+  {
+    "id": 309,
+    "question": "How do we measure muon energies for muons in the TeV range?"
+  },
+  {
+    "id": 310,
+    "question": "For an EM calorimeter, what is the meaning of radiation length? Critical energy? Moliere radius? Is the critical energy the same for electrons and muons?"
+  },
+  {
+    "id": 311,
+    "question": "How can dE/dx curves be used for particle ID?"
+  },
+  {
+    "id": 312,
+    "question": "Consider a muon. Sketch dE/dx vs gamma*beta. Describe the features. Can you write down the Bethe-Bloch equation?"
+  },
+  {
+    "id": 313,
+    "question": "Consider a muon. Sketch dE/dx vs gamma*beta. Describe the features. Can you write down the Bethe-Bloch equation?"
+  },
+  {
+    "id": 314,
+    "question": "Consider a muon. Sketch dE/dx vs gamma*beta. Describe the features. Can you write down the Bethe-Bloch equation?"
+  },
+  {
+    "id": 315,
+    "question": "What is the primary process by which the sun produces energy? How long does it take for photons produced at the core of the sun to reach earth? What about neutrinos?"
+  },
+  {
+    "id": 316,
+    "question": "What is a WIMP? What is the WIMP miracle? Describe possible experimental signatures."
+  },
+  {
+    "id": 317,
+    "question": "There are three ways to look for WIMPS: 1) production, 2) direct detection, and 3) indirect detection. For each, describe the experimental signature."
+  },
+  {
+    "id": 318,
+    "question": "For each of the three types of WIMP searches, name an example of experiment."
+  },
+  {
+    "id": 319,
+    "question": "AMS searches for high energy e+ and e-. How high is the energy? What's the BSM motivation for this search? What experimental anomaly are they investigating?"
+  },
+  {
+    "id": 320,
+    "question": "Describe electromagnetic calorimeters. How long does an EM calorimeter need to be? What is a homogeneous calorimeter? What is a sampling one?"
+  },
+  {
+    "id": 321,
+    "question": "What is a reasonable thickness for the lead sheets in a EM sampling calorimeter?"
+  },
+  {
+    "id": 322,
+    "question": "Describe hadronic calorimeters. What absorber would you use? How thick would you make the slabs?"
+  },
+  {
+    "id": 323,
+    "question": "In the early universe, what was the QCD phase transition? What type of experiments search for evidence of this transition? Has it been observed?"
+  },
+  {
+    "id": 324,
+    "question": "Draw the QGP phase diagram"
+  },
+  {
+    "id": 325,
+    "question": "Compute the average number of interactions per bunch crossing for a luminosity L=2.5E+31 cm^-2s^-1 if the total cross section is sigma=20mb and bunch crossings occur every 4 micro-s"
+  },
+  {
+    "id": 326,
+    "question": "Roughly, what is the probability of having zero interactions in a bunch crossing for the previous question?"
+  },
+  {
+    "id": 327,
+    "question": "Explain the present proposed raison d'être for the International Linear Collider (ILC). Why is this collider linear?"
+  },
+  {
+    "id": 328,
+    "question": "What do we mean when we say that production of a heavy particle us \"limited by phase space\"?"
+  },
+  {
+    "id": 329,
+    "question": "How do we measure the invisible width of the Z? How is this measurement used to show there are three active neutrinos?"
+  },
+  {
+    "id": 330,
+    "question": "What do we mean when we talk about BBN? Which isotopes were created in BBN? More or less, how good are our BBN predictions? Do they agree with experiments? What type of experiments?"
+  },
+  {
+    "id": 331,
+    "question": "Write down the formula for the probability for: B_s -> B_s(bar)"
+  },
+  {
+    "id": 332,
+    "question": "How do you search for B_s mixing?"
+  },
+  {
+    "id": 333,
+    "question": "Draw the photon-photon collision Feynman diagram"
+  },
+  {
+    "id": 334,
+    "question": "How to make a polarized proton target? What about a polarized neutron target?"
+  },
+  {
+    "id": 335,
+    "question": "What are the symmetries of the Standard Model?"
+  },
+  {
+    "id": 336,
+    "question": "Show that parity is conserved in QCD and QED"
+  },
+  {
+    "id": 337,
+    "question": "Show that the CP eigenstates |K1> and |K2> are even and odd respectively under CP transformations"
+  },
+  {
+    "id": 338,
+    "question": "Draw diagrams for possible nutrino-matter interactions"
+  },
+  {
+    "id": 339,
+    "question": "At which scales are different interactions expected to be unified?"
+  },
+  {
+    "id": 340,
+    "question": "Draw the diagram for rho_0 -> Pi+ Pi-"
+  },
+  {
+    "id": 341,
+    "question": "What is the DGLAP equation?"
+  },
+  {
+    "id": 342,
+    "question": "How do you measure the neutrino mass? Describe the Katrin experiment and Project 8"
+  },
+  {
+    "id": 343,
+    "question": "How do you make a polarized proton beam?"
+  },
+  {
+    "id": 344,
+    "question": "Describe the seesaw mechanism that characterizes the neutrino masses"
+  },
+  {
+    "id": 345,
+    "question": "How does a Compton polarimeter work?"
+  },
+  {
+    "id": 346,
+    "question": "What is an ECR ion source?"
+  },
+  {
+    "id": 347,
+    "question": "What is a bolometer?"
+  },
+  {
+    "id": 348,
+    "question": "What is a Siberian Snake?"
+  },
+  {
+    "id": 349,
+    "question": "How is carbon 12 produced in stars? What is the Hoyle resonance?"
+  },
+  {
+    "id": 350,
+    "question": "What is the LPM effect?"
+  },
+  {
+    "id": 351,
+    "question": "There are three standard ways to directly measure a particle velocity. What are they?"
+  },
+  {
+    "id": 352,
+    "question": "How would an experiment to directly observe the tau neutrino be designed?"
+  },
+  {
+    "id": 353,
+    "question": "What is the running of the Weinberg angle? What is the NuTeV anomaly?"
+  },
+  {
+    "id": 354,
+    "question": "What are Dalitz plots? What is the tau-theta puzzle?"
+  },
+  {
+    "id": 355,
+    "question": "What is the QCD scale Lambda and how can it be experimentally determined?"
+  },
+  {
+    "id": 356,
+    "question": "What is the Landau Pole?"
+  },
+  {
+    "id": 357,
+    "question": "What is the strong CP problem? What is the Peccei-Quinn mechanism?"
+  },
+  {
+    "id": 358,
+    "question": "Describe Cosmic Rays. What does their spectrum look like?"
+  },
+  {
+    "id": 359,
+    "question": "How do you produce an antiproton beam?"
+  },
+  {
+    "id": 360,
+    "question": "What is pulse shape discrimination?"
+  },
+  {
+    "id": 361,
+    "question": "How do neutrons interact with matter and how can we detect them?"
+  },
+  {
+    "id": 362,
+    "question": "How can we measure the neutron skin of a heavy nucleus?"
+  },
+  {
+    "id": 363,
+    "question": "What is Bremsstrahlung?"
+  },
+  {
+    "id": 364,
+    "question": "Describe renormalization in QED and QCD"
+  },
+  {
+    "id": 365,
+    "question": "What do we mean when we say that the mass of the Higgs boson (before its discovery) could be constrained from quantum loop corrections?"
+  },
+  {
+    "id": 366,
+    "question": "Draw the diagrams and cross section plot for e-p scattering comparing neutral and charged currents"
+  },
+  {
+    "id": 367,
+    "question": "Draw a plot of e-p scattering cross section as a function of hadronic final state mass, and identify the regions for elastic, resonance, and DIS"
+  },
+  {
+    "id": 368,
+    "question": "Why do neutrino-nucleon interactions dominate over neutrino-electron interactions in matter?"
+  },
+  {
+    "id": 369,
+    "question": "Draw the per-nucleon cross section ratio σFe/σd as a function of Bjorken-x from 0 to 2 and name interesting regions"
+  },
+  {
+    "id": 370,
+    "question": "What are typical ranges, cross sections, and time scales for the SM interactions?"
+  },
+  {
+    "id": 371,
+    "question": "What is explicit symmetry breaking? What is spontaneous symmetry breaking? What are goldstone bosons?"
+  },
+  {
+    "id": 372,
+    "question": "What are chiral symmetry, chiral symmetry breaking, and chiral perturbation theory? What is chiral restoration?"
+  },
+  {
+    "id": 373,
+    "question": "How are the current quark masses determined?"
+  },
+  {
+    "id": 374,
+    "question": "How do you know that the weak interaction is a broken symmetry?"
+  },
+  {
+    "id": 375,
+    "question": "How are the parameters of the CKM matrix measured?"
+  },
+  {
+    "id": 376,
+    "question": "What is the relationship between PDF, FF, GPD, and TMD?"
+  },
+  {
+    "id": 377,
+    "question": "How was the electron mass determined?"
+  },
+  {
+    "id": 378,
+    "question": "How can the mass of the muon be determined?"
+  },
+  {
+    "id": 379,
+    "question": "How can the mass of the tau lepton be determined?"
+  },
+  {
+    "id": 380,
+    "question": "What is resonance fluorescence? How do we know experimentally that neutrinos are lefthanded?"
+  },
+  {
+    "id": 381,
+    "question": "Rank the branching ratios for B- -> e- anti-nu_e,  B- -> mu- anti-nu_mu,  B- -> tau- anti-nu_tau."
+  },
+  {
+    "id": 382,
+    "question": "Draw diagrams for B0_s -> mu+ mu- and B0_s -> tau+ tau-. Why are measurements of these processes interesting? Which one is more suppressed?"
+  },
+  {
+    "id": 383,
+    "question": "How does the neutrino Majorana mass depend on the lightest neutrino mass?"
+  },
+  {
+    "id": 384,
+    "question": "Describe the CUORE experiment"
+  },
+  {
+    "id": 385,
+    "question": "What is the Askaryan effect? What is it used for?"
+  },
+  {
+    "id": 386,
+    "question": "Consider a direct WIMP search. You want to shield your detector from Cosmic Rays, so you go deep underground. How deep do you need to go?"
+  },
+  {
+    "id": 387,
+    "question": "How do you produce a positron beam?"
+  },
+  {
+    "id": 388,
+    "question": "What are leptoquarks?"
+  },
+  {
+    "id": 389,
+    "question": "What was the original theoretical motivation to introduce \"color\"?"
+  },
+  {
+    "id": 390,
+    "question": "How does Delta++ decay? What does this say about its lifetime?"
+  },
+  {
+    "id": 391,
+    "question": "Draw the Feynman diagram for pi+ p -> K+ Sigma+"
+  },
+  {
+    "id": 392,
+    "question": "Use isospin invariance to show that sigma(pp->Pi+d)/sigma(np->Pi0d)=2"
+  },
+  {
+    "id": 393,
+    "question": "Sigma-particles are produced via the strong interaction. However they decay via the weak interaction. Why?"
+  },
+  {
+    "id": 394,
+    "question": "What do we mean when we talk about color suppression?"
+  },
+  {
+    "id": 395,
+    "question": "Why is the phi-resonance so narrow? What about psi, psi', and psi''?"
+  },
+  {
+    "id": 396,
+    "question": "What is the helicity of e- in mu- -> e- anti-nu_e nu_mu? What about e+ in mu+ -> e+ nu_e anti-nu_mu?"
+  },
+  {
+    "id": 397,
+    "question": "Gluons have no electric charge, and photons have no color charge. Thus, g's and gammas don't couple to one another. Can you have a process gamma g -> q q-bar?"
+  },
+  {
+    "id": 398,
+    "question": "Think of the weak interaction. Nothing prevents us from brutally breaking the gauge symmetry by inserting explicit mass terms into the lagrangian. Then, why do we stick to spontaneuos symmetry breaking?"
+  },
+  {
+    "id": 399,
+    "question": "What are the energies of the first two excited states of the deuteron?"
+  },
+  {
+    "id": 400,
+    "question": "Can the deuteron have a P (l=1) component in its wavefunction? Why?"
+  },
+  {
+    "id": 401,
+    "question": "Is the deuteron in an S-state? How do we know?"
+  },
+  {
+    "id": 402,
+    "question": "What is the J^P of 40Ca? What about the first excited state?"
+  },
+  {
+    "id": 403,
+    "question": "Mention and describe some vibrational modes for spherical nuclei"
+  },
+  {
+    "id": 404,
+    "question": "Most detectors use solenoid magnets to bend particle trajectories. However, Atlas uses a toroid instead. Why?"
+  },
+  {
+    "id": 405,
+    "question": "In e+e- collisions, you produce J/Psi, but no eta_c. Both mesons are cc-bar and have similar masses. Why is this the case?"
+  },
+  {
+    "id": 406,
+    "question": "How fast are relic neutrinos moving?"
+  },
+  {
+    "id": 407,
+    "question": "What is the energy of alpha particles in a typical alpha decay?"
+  },
+  {
+    "id": 408,
+    "question": "What are the four lowest order Feynman diagrams for Higgs production at hadron colliders?"
+  },
+  {
+    "id": 409,
+    "question": "In a scintillator detector, when an excited molecule de-excites, it may release photons with a wavelength that excites other molecules rather than escapint to the PMTs. How can we ensure this doesn't happen?"
+  },
+  {
+    "id": 410,
+    "question": "How do you produce a Lambda baryon in a pp experiment? How does it decay?"
+  },
+  {
+    "id": 411,
+    "question": "What is kinematic fitting?"
+  },
+  {
+    "id": 412,
+    "question": "Neutrino beam fluxes are really broad as a function of energy. What's the experimental technique used to make these fluxes narrower?"
+  },
+  {
+    "id": 413,
+    "question": "What is the Pc(4380)+ state? Where was it discovered?"
+  },
+  {
+    "id": 414,
+    "question": "What are the three pilars of moder cosmology?"
+  },
+  {
+    "id": 415,
+    "question": "What are the Sakharov conditions for baryogenesis (or excess of matter over antimatter)?"
+  },
+  {
+    "id": 416,
+    "question": "In wave scattering theory, what is scattering amplitude? How is it related to scattering cross section? What are: optical theorem, phase shifts, and partial wave analysis?"
+  },
+  {
+    "id": 417,
+    "question": "We expect for WIMPs to scatter elastically off nuclei. Why not off atoms or nucleons?"
+  },
+  {
+    "id": 418,
+    "question": "How do you study collective motion effects in heavy-ion collisions?"
+  },
+  {
+    "id": 419,
+    "question": "How is the QGP shear viscosity determined? Why is the result striking?"
+  },
+  {
+    "id": 420,
+    "question": "What are the near- and away-side ridges in heavy-ion collisions?"
+  },
+  {
+    "id": 421,
+    "question": "Which part of the QGP phase diagram is explored at LHC? How can regions at greater baryon chemical potential be analyzed?"
+  },
+  {
+    "id": 422,
+    "question": "Mention two of the effects predicted if a QGP were formed. What is the nuclear modification factor R_AA? Plot R_AA as a function of number of participants"
+  },
+  {
+    "id": 423,
+    "question": "Draw the AMS positron spectrum and anti-proton to proton ratio"
+  },
+  {
+    "id": 424,
+    "question": "What are 3 types of signals that Dark Matter direct detection experiments use to detect nuclear recoils caused by WIMPs. Give examples of experiments that use each one, or 2 out of 3"
+  },
+  {
+    "id": 425,
+    "question": "Draw the spin-dependent and independent Dark Matter direct detection exclusion plots. What are some features of these plots? What makes the spin-dependent and independent interactions different?"
+  },
+  {
+    "id": 426,
+    "question": "Draw the plot corresponding to WIMP density as a function of Temperature and use this info to obtain the WIMP miracle"
+  },
+  {
+    "id": 427,
+    "question": "If the LHC is producing Dark Matter, why not just put a WIMP detector in the ground underneath CMS and look for WIMPS that way?"
+  },
+  {
+    "id": 428,
+    "question": "What is the pseudorapidity coverage of CMS, Alice, ATLAS, and LHCb? Why is LHCb so different?"
+  },
+  {
+    "id": 429,
+    "question": "What is the instantaneous (design) luminosity that CMS can handle? What about LHCb?"
+  },
+  {
+    "id": 430,
+    "question": "What are the approximate rates of the CMS trigger by level?"
+  },
+  {
+    "id": 431,
+    "question": "What were the five channels in which the Higgs searches were performed? What are the relative cross sections? Which had detections? Draw the money plot for each channel"
+  },
+  {
+    "id": 432,
+    "question": "What are the different Higgs production mechanisms? What are the dominant processes at LHC? How about Tevatron? How do their cross section scale with Mandelstam \"s\"?"
+  },
+  {
+    "id": 433,
+    "question": "Draw the typical potential that protons and neutrons feel in a typical nucleus as a function of distance from the center of the nucleus"
+  },
+  {
+    "id": 434,
+    "question": "Axions and Dark Photons are both massive bosons considered possible Dark Matter candidates. Given this info, could we speculate that Axions and Dark Photons are the same particle?"
+  },
+  {
+    "id": 435,
+    "question": "The non-abelian character of the electroweak theory implies there are triple and quartic gauge boson vertices. What are the possibilities?"
+  },
+  {
+    "id": 436,
+    "question": "Why do B physics at a hadron collider? Especially when the environment is so much messier than that at B-factories (e+e- colliders)?"
+  },
+  {
+    "id": 437,
+    "question": "Why do B physics at a hadron collider? Especially when the environment is so much messier than that at B-factories (e+e- colliders)?"
+  },
+  {
+    "id": 438,
+    "question": "The LHCb spectrometer has a dipole magnetic field. This makes the detector very sensitive in the forward region. Would this type of magnet be suitable for the EIC?"
+  },
+  {
+    "id": 439,
+    "question": "Why do you need a forward detector like LHCb to study physics at LHC?"
+  },
+  {
+    "id": 440,
+    "question": "Mention a few experimental techniques used to look for dark photons and give examples of experiments for each."
+  },
+  {
+    "id": 441,
+    "question": "Draw the Feynman diagram used to calculate the neutron electric-dipole moment."
+  },
+  {
+    "id": 442,
+    "question": "In collider experiments, the polar angle theta is expressed in terms of rapidity or pseudorapidity. Why not use theta directly?"
+  },
+  {
+    "id": 443,
+    "question": "Estimate the number of electrons per unit volume on planet earth"
+  },
+  {
+    "id": 444,
+    "question": "What are some of the open questions in neutrino physics?"
+  },
+  {
+    "id": 445,
+    "question": "Write down the non-relativistic QCD potential and explain its terms"
+  },
+  {
+    "id": 446,
+    "question": "How does the Drell-Yan cross section scale with Mandelstam \"s\"? Draw a plot."
+  },
+  {
+    "id": 447,
+    "question": "What are typical values for: momentum resolutions, ECAL resolutions, HCAL resolutions, and spatial resolution of silicon and ionization detectors?"
+  },
+  {
+    "id": 448,
+    "question": "When cosmic rays shower in the atmosphere, do we observe more mu+ or mu-?"
+  },
+  {
+    "id": 449,
+    "question": "What is the EMC effect? What are some of the proposed explanations?"
+  },
+  {
+    "id": 450,
+    "question": "How does a Time-Projection Chamber (TPC) work?"
+  },
+  {
+    "id": 451,
+    "question": "What is a micromega detector?"
+  },
+  {
+    "id": 452,
+    "question": "What are sterile neutrinos? How are they searched for?"
+  },
+  {
+    "id": 453,
+    "question": "What are short-range correlations?"
+  },
+  {
+    "id": 454,
+    "question": "Describe a few methods that can be used to enrich Uranium."
+  },
+  {
+    "id": 455,
+    "question": "In heavy ion collisions, what is glasma?"
+  },
+  {
+    "id": 456,
+    "question": "Which particle did DONUT discover and how?"
+  },
+  {
+    "id": 457,
+    "question": "How can you measure the eff of a detector?"
+  },
+  {
+    "id": 458,
+    "question": "What is the rate of random coincidences between N detectors?"
+  },
+  {
+    "id": 459,
+    "question": "Why is the radiation length for EM X_0 smaller than the interaction length for the strong force lambda_I?"
+  },
+  {
+    "id": 460,
+    "question": "Radiation units? Typical values?"
+  },
+  {
+    "id": 461,
+    "question": "Describe a bolometer and its typical usage"
+  },
+  {
+    "id": 462,
+    "question": "How can you measure the neutrino mass hierarchy? CP violating phase?"
+  },
+  {
+    "id": 463,
+    "question": "Describe how to obtain the Equation of State (EOS) of nuclear matter.Describe the main experiments used to constrain the EOS"
+  },
+  {
+    "id": 464,
+    "question": "What is the connection between the radius of a neutron star and the EOS?"
+  },
+  {
+    "id": 465,
+    "question": "What is gluon saturation?"
+  },
+  {
+    "id": 466,
+    "question": "Describe the main experiments used to measure electron, proton, and neutron EDMs"
+  },
+  {
+    "id": 467,
+    "question": "Describe the EIC. How will it provide a 3D view of the proton? What are its most important features?"
+  },
+  {
+    "id": 468,
+    "question": "Explain why binding energies are useful to understand the origin of elements in the universe."
+  },
+  {
+    "id": 469,
+    "question": "Describe the main concepts used to create unstable nuclei."
+  },
+  {
+    "id": 470,
+    "question": "how do you measure the pi0 lifetime?"
+  },
+  {
+    "id": 471,
+    "question": "why measure W+- asymmetry (ie what's the physics)? Why is this more interesting at LHCb than at CMS?"
+  },
+  {
+    "id": 472,
+    "question": "1. K+ -> nu_e e+, 2.  K+ -> nu_mu mu+, 3.  K+ -> pi0 e+ nu_e. Which do you expect to have largest Br? Smallest? Why?"
+  },
+  {
+    "id": 473,
+    "question": "If a particle with average lifetime tau has not decayed after a time t, what is the probability that it decays in the subsequent interval t?"
+  },
+  {
+    "id": 474,
+    "question": "Do you know your units of cross section? Can you convert from barns to cm2? And for a 10 GeV beam hitting a fixed target, can you estimate, very roughly, the magnitude of the cross section of a pp interaction and a nu p interaction?"
+  },
+  {
+    "id": 475,
+    "question": "Do you know the value of hbarc? The value of the fine-structure constant? alpha_s(Q2 = 1 GeV2)? These values are useful to know."
+  },
+  {
+    "id": 476,
+    "question": "Draw the Feynman diagrams for neutral current and charged current neutrino scattering. Charged current scattering was discovered much earlier than neutral current scattering. Why were neutral current events so difficult to demonstrate?"
+  },
+  {
+    "id": 477,
+    "question": "Direct production of the W and Z bosons were first observed at what collider? This collider made use of a new concept, which led to a Nobel prize, called stochastic cooling. What is that?"
+  },
+  {
+    "id": 478,
+    "question": "What accelerator has allowed the most precise measurements of Z decays to date?"
+  },
+  {
+    "id": 479,
+    "question": "In the Standard Model the W coupling allows for flavor change (e.g. d --> u), but the Z coupling does not. This is consistent with what we see, but is there anything fundamental about this? In another universe, could the Z coupling also allow for flavor change? (where electric charge is conserved, so d ! s for example), without any other major changes to the Standard Model?"
+  },
+  {
+    "id": 480,
+    "question": "Do solar neutrinos oscillate as they travel from the sun to the earth? Why or why not? Without derivations, only with words and sketches, discuss the MSW effect."
+  },
+  {
+    "id": 481,
+    "question": "When we discuss “matter effects” in neutrino oscillations, what are we referring to? How can this help us learn the mass hierarchy? No derivations – explain in words and sketches."
+  },
+  {
+    "id": 482,
+    "question": "How would you design a neutrino experiment using KL’s where the initial flavor of the neutrino is tagged? Will you see oscillations in a this flavor-tagged neutrino experiment?"
+  },
+  {
+    "id": 483,
+    "question": "In studying ratios of structure functions measured from various nuclei, the plots often go to x bj > 1. How can this happen? What can cause x bj > 1?"
+  },
+  {
+    "id": 484,
+    "question": "A major discovery at RHIC was the production of a “perfect fluid” with sheer viscosity approaching zero. Explain what they were seeing and why this is very exciting"
+  },
+  {
+    "id": 485,
+    "question": "In heavy ion interactions, certain ideas and terms come up. First of all, can you make a sketch of what two colliding heavy ions looks like? What do we mean by centrality? What are participants as opposed to spectator particles, and what kind of particles are they? HI collisions are often discussed in terms of rapidity. What is rapidity?"
+  },
+  {
+    "id": 486,
+    "question": "What is a Free Electron Laser"
+  },
+  {
+    "id": 487,
+    "question": "What sets the Cherenkov threshold? What sets the opening angle of a Cherenkov ring? Roughly, how does the Cherenkov flux vary with wavelength? What wavelength range do we usually use to detect Cherenkov light?"
+  },
+  {
+    "id": 488,
+    "question": "What is the most important meson for B factories?"
+  },
+  {
+    "id": 489,
+    "question": "What is the most important baryon for neutrino beams?"
+  },
+  {
+    "id": 490,
+    "question": "Why do we need theories that respect gauge invariance?"
+  },
+  {
+    "id": 491,
+    "question": "What was the evidence we needed the Z boson?"
+  },
+  {
+    "id": 492,
+    "question": "What is the approximate formula for the nuclear radius? Why is this not generally correct (think about adding more neutrons to a Z)?"
+  },
+  {
+    "id": 493,
+    "question": "What is the average nuclear density?"
+  },
+  {
+    "id": 494,
+    "question": "Why can the proton decay when it's bound? And why can the neutron be stable when it's bound?"
+  },
+  {
+    "id": 495,
+    "question": "Draw the nuclear potential between nucleons, and label its three primary components as functions of separation r. Why is it repulsive at small r? Does it look the same for bound nucleons?"
+  },
+  {
+    "id": 496,
+    "question": "What are the lowest nonvanishing orders of electric and magnetic moments of nuclei?"
+  },
+  {
+    "id": 497,
+    "question": "What are zero-coupled pairs? What are their L and S? How do they contribute to the magnetic moment of the nucleus?"
+  },
+  {
+    "id": 498,
+    "question": "What are the Schmidt lines?"
+  },
+  {
+    "id": 499,
+    "question": "What is the spin of the GS of even-even nuclei? What does this imply regarding pairing interactions?"
+  },
+  {
+    "id": 500,
+    "question": "Briefly describe how alpha particles escape the nucleus' binding energy. For which A does alpha decay become favorable?"
+  },
+  {
+    "id": 501,
+    "question": "Why do most fission processes end up with two fragments of unequal mass, rather than two fragments of roughly A/2 nucleon number?"
+  },
+  {
+    "id": 502,
+    "question": "What is a typical fission reaction chain?"
+  },
+  {
+    "id": 503,
+    "question": "Write down the nuclear transition matrix element formula, including the angular momentum selection rule."
+  },
+  {
+    "id": 504,
+    "question": "What are the 3 selection rules for EM transitions in nuclei?"
+  },
+  {
+    "id": 505,
+    "question": "What is the dominant decay mode for lighter nuclei and why?"
+  },
+  {
+    "id": 506,
+    "question": "What is a giant resonance?"
+  },
+  {
+    "id": 507,
+    "question": "Describe the rotational model of nuclei. Where are spherical and deformed nuclei preferred?"
+  },
+  {
+    "id": 508,
+    "question": "What are some of the specal properties of closed shell nuclei?"
+  },
+  {
+    "id": 509,
+    "question": "What is the single particle basis for nuclei? How does this lead to magic numbers? List the magic numbers."
+  },
+  {
+    "id": 510,
+    "question": "What is the Hartree-Fock method?"
+  },
+  {
+    "id": 511,
+    "question": "How can you form compound nuclei? At what energies can you do this? What does the cross section as a function of energy look like?"
+  },
+  {
+    "id": 512,
+    "question": "What is a direct reaction?"
+  },
+  {
+    "id": 513,
+    "question": "How can you study nucleon-nucleon potential?"
+  },
+  {
+    "id": 514,
+    "question": "Why is meson nucleus scattering interesting?"
+  },
+  {
+    "id": 515,
+    "question": "How can you make neutron-rich nuclei? proton-rich ones?"
+  },
+  {
+    "id": 516,
+    "question": "Describe the 3 possible types of heavy ions reactions."
+  },
+  {
+    "id": 517,
+    "question": "Describe stellar nucleosynthesis."
+  },
+  {
+    "id": 518,
+    "question": "The average T in the Sun's core is far below the energy needed to overcome the Coloumb barrier for fusion. How's it possible that fusion does happen then?"
+  },
+  {
+    "id": 519,
+    "question": "What are the PP chains? The CNO cycle? What is produced in each?"
+  },
+  {
+    "id": 520,
+    "question": "After all the Hydrogen is burned what happens? Describe the evolution of the life of a star."
+  },
+  {
+    "id": 521,
+    "question": "What is neutrino colling in supernovae?"
+  },
+  {
+    "id": 522,
+    "question": "What is explosive nucelosynthesis in supernovae?"
+  },
+  {
+    "id": 523,
+    "question": "Why did BBN not produce anything beyond Li (in any significant quantities)? and why did it produce so much 4He?"
+  },
+  {
+    "id": 524,
+    "question": "Describe which particles are most abundant in each of the following: top of Earth's atmosphere, ground level, and deep underground."
+  },
+  {
+    "id": 525,
+    "question": "Take a gamma source that emits 2 photons, each 1 MeV. Place that source in a kiloton TPC, and then place it in front of a small scintillator. Draw the energy distributions you would measure from each."
+  },
+  {
+    "id": 526,
+    "question": "How are elements heavier than iron produced and where?"
+  },
+  {
+    "id": 527,
+    "question": "What's your favorite isotope? Mine is potassium 40. It's 5+ and decays to 0+. Is potassium long lived? Explain your reasoning?"
+  },
+  {
+    "id": 528,
+    "question": "What limits your resolution in a Si tracker? Suppose you had infinite funding. How would you arrange your tracker layers? Would you place many of them very closely? Few of them? Spaced apart?"
+  },
+  {
+    "id": 529,
+    "question": "Why would a doctor use a proton therapy instead of gamma ray therapy to irradiate a tumor?"
+  },
+  {
+    "id": 530,
+    "question": "If I were a dentist, what x-ray source would I use for medical imaging?"
+  },
+  {
+    "id": 531,
+    "question": "What is a giant dipole resonance?"
+  },
+  {
+    "id": 532,
+    "question": "What are Nilsson Orbitals?"
+  },
+  {
+    "id": 533,
+    "question": "How do they measure the elements of the PMNS?"
+  },
+  {
+    "id": 534,
+    "question": "How do they measure the elements of the CKM?"
+  },
+  {
+    "id": 535,
+    "question": "Where was the DIS first studied."
+  },
+  {
+    "id": 536,
+    "question": "What is a grazing collision?"
+  },
+  {
+    "id": 537,
+    "question": "What is an r-process exactly?"
+  },
+  {
+    "id": 538,
+    "question": "What are some hints of the EW unification?"
+  },
+  {
+    "id": 539,
+    "question": "What is the most precise measurement ever made in the SM."
+  },
+  {
+    "id": 540,
+    "question": "What is a feet down vs a non-prompt decay?"
+  },
+  {
+    "id": 541,
+    "question": ""
+  },
+  {
+    "id": 542,
+    "question": ""
+  },
+  {
+    "id": 543,
+    "question": "In electron-proton inelastic scattering... how do you measure Ge and Gm?"
+  },
+  {
+    "id": 544,
+    "question": "What's the time resolution of the PID detector? Why don't you use a TOF detector? What is the velocity resolution of the TOF detector with ns resolution?"
+  },
+  {
+    "id": 545,
+    "question": ""
+  },
+  {
+    "id": 546,
+    "question": "How do you measure the luminosity of the beam? (Use forward detectors to measure bhabha scattering) What are some characteristics of bhabha scattering?"
+  },
+  {
+    "id": 547,
+    "question": "What is the neutrino flux? Does that match your event rate?\n"
+  },
+  {
+    "id": 548,
+    "question": "W+/W- assymetry at LHCb. Ratio of the W+/W- production (Phil)"
+  },
+  {
+    "id": 549,
+    "question": "How does an HCAL work? What is the interaction length? What is the width of the shower? Do you only detect neutral pions? Why is neutral pion 1/3 of the total pion production? (isospin equivalent)"
+  },
+  {
+    "id": 550,
+    "question": "How do we measure the W mass? How do we know the charge of the W? Lepton case is easy, but what about hadronic final states?"
+  },
+  {
+    "id": 551,
+    "question": "How do we measure the running of alpha_s? "
+  },
+  {
+    "id": 552,
+    "question": "How are elements heavier than iron produced? Where does the pressure of neutron star come from (pauli exclusion)? Can protons and electrons also exhibit similar pauli exclusion?"
+  },
+  {
+    "id": 553,
+    "question": "Heavy ion: tell us about the flow of the QGP. OK be careful here: The elliptic flow is saying that the momentum of the soft particles (not jets!) on the azimuthal direction is larger than the momentum of soft particles in the z direction. This is because the pressure gradient in the azimuthal is larger (smaller distance from center to outside), which pushes the soft particles outward with more momentum. (Bolek)\n"
+  },
+  {
+    "id": 554,
+    "question": "Hadronization timescale."
+  },
+  {
+    "id": 555,
+    "question": "Why are meson vector wave functions only approximate?"
+  },
+  {
+    "id": 556,
+    "question": ""
+  },
+  {
+    "id": 557,
+    "question": "How do we know experimentally that neutrinos are lefthanded?"
+  }
+]

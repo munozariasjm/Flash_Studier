@@ -1,0 +1,39 @@
+{
+    "name": "study-sidekick",
+    "private": false,
+    "description": "A local-first, AI-assisted spaced repetition study platform.",
+    "version": "1.0.0",
+    "type": "module",
+    "author": "Jose",
+    "license": "MIT",
+    "homepage": "https://github.com/jose/study-sidekick#readme",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/jose/study-sidekick.git"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@react-spring/web": "^9.7.0",
+        "@use-gesture/react": "^10.3.0",
+        "canvas-confetti": "^1.9.4",
+        "idb": "^8.0.0",
+        "katex": "^0.16.42",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "react-force-graph-2d": "^1.29.1",
+        "react-latex-next": "^3.0.0",
+        "react-router-dom": "^7.1.0",
+        "recharts": "^2.15.0"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.0.0",
+        "@vitejs/plugin-react": "^4.3.0",
+        "tailwindcss": "^4.0.0",
+        "vite": "^6.0.0",
+        "vite-plugin-pwa": "^0.21.0"
+    }
+}

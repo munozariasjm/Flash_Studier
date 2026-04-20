@@ -1,0 +1,620 @@
+[
+  {
+    "id": 15,
+    "question": "You have 4 cookies which are sources. You have to swallow one, put one in your pocket, hold one at arm's length, and throw one away. How do you choose?",
+    "hint": "Eat gamma (bc doesn't matter where you are and they penetrate), pocket beta or alpha (doesn't penatrate skin), chuck netruons (scary!)",
+    "category": "Detectors"
+  },
+  {
+    "id": 16,
+    "question": "What's an auger electron?",
+    "hint": "electron that gets knocked out by secondary gamma",
+    "category": "Detectors"
+  },
+  {
+    "id": 20,
+    "question": "What is a compensating calorimeter?",
+    "hint": "HCal a lot of energy goes into breaking up nuclei -- depleated uranium so you get photons from the fission",
+    "category": "Detectors"
+  },
+  {
+    "id": 21,
+    "question": "Draw the dE/dx curve",
+    "hint": "Look up Bethe-Bloch",
+    "category": "Detectors"
+  },
+  {
+    "id": 22,
+    "question": "What is the radiation length?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 40,
+    "question": "How does the rate of ionization energy loss (dE/dx) depend on the material?",
+    "hint": "dE/dX proportional to Z",
+    "category": "Detectors"
+  },
+  {
+    "id": 41,
+    "question": "How do electrons in a high energy experiment interact with the detector?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 42,
+    "question": "Why isn't Bremsstrahlung as important to other particles as it is for electrons?",
+    "hint": "1/m^2 dependence",
+    "category": "Detectors"
+  },
+  {
+    "id": 43,
+    "question": "How do photons interact with matter?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 44,
+    "question": "Describe an electromagnetic shower",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 45,
+    "question": "Describe hadronic showers",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 46,
+    "question": "Stable particles can be detected in particle detectors. Most unstables particles decay before (\u2026) detected. What unstable particles live long enough to be detected?",
+    "hint": "K, pi, n",
+    "category": "Detectors"
+  },
+  {
+    "id": 47,
+    "question": "What's the signature of different particles in a detector?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 49,
+    "question": "Describe B-tagging",
+    "hint": "B prodcued at pp collisions (primary vertex) can live long enough to travel ~mm and then decay (secondary vertex). Distinguish them with good enough spatial resolution",
+    "category": "Detectors"
+  },
+  {
+    "id": 50,
+    "question": "What are the two most important features of an acccelerator?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 51,
+    "question": "List some collider particle accelerators",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 184,
+    "question": "Order these detectors in terms of time response: Silicon, Plastic Scintillator, Drift chamber",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 185,
+    "question": "Explain how a PMT works. What is a stage? What's a typical number of stages? What's a typical gain?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 186,
+    "question": "In what energy range does Compton scattering dominate the photon-matter interaction? What dominates at lower and higher energies? How does this depend on the material?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 187,
+    "question": "What is transition radiation? How are transition radiation detectors designed? Can you briefly describe the AMS TRD?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 188,
+    "question": "What is the source of light produced by electrons traversing a lead glass calorimeter?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 189,
+    "question": "What is meant by a MIP?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 190,
+    "question": "How does a silicon detector work? What's the advantage over a drift chamber? What is a big drawback? What experiment has more silicon in it than any other?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 191,
+    "question": "A MIP traverses a silicon detector. How many electrons will be liberated?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 192,
+    "question": "What determines the lateral development of electromagnetic and hadronic showers?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 193,
+    "question": "What is luminosity? Write down the formula and explain the terms. How is it measured at LHC?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 194,
+    "question": "Describe how ionization detectors work.",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 195,
+    "question": "Describe three types of ionization mechanisms.",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 196,
+    "question": "A MIT traverses a 2.5 cm thick drift chamber filled with argon-isobutane. How many ionized electrons result?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 197,
+    "question": "What is the typical drift velocity for electrons in a drift chamber?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 198,
+    "question": "What happens when electrons get close to the wire in a drift chamber?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 199,
+    "question": "What is the first townsend coefficient?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 200,
+    "question": "In ionization detectors, argon-isobutane is used. What is the purpose of argon and isobutane? What gets added to make this a magic gas? Name other magic gases",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 201,
+    "question": "What is a multi-wire proportional chamber (MWPC)?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 202,
+    "question": "How does a drift chamber work? Aside from statistics of the ionized electrons, what factors affect the resolution?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 220,
+    "question": "Does a pion ever behave as a MIP? Can it ever be described by the Bethe-Bloch equation?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 228,
+    "question": "What is a free-electron laser?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 238,
+    "question": "Give pros and cons of collider and fixed target experiments",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 239,
+    "question": "What is the ratio of energy loss for protons and electrons by synchrotron radiation?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 240,
+    "question": "What is the cause of pile-up?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 246,
+    "question": "How to make a polarized proton beam?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 247,
+    "question": "Why does Stern-Gerlach separation not work on electrons?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 248,
+    "question": "How to make a polarized electron beam?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 256,
+    "question": "Describe how a gas electron multiplier (GEM) detector works",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 270,
+    "question": "Missing Et is a signature for new physics at colliders. What is missing Et? What are three non-exotic issues in detectors that lead to apparent missing Et?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 291,
+    "question": "What are the pros and cons of a pp vs p-pbar colliders?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 292,
+    "question": "What are the pros and cons of a muon collider?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 293,
+    "question": "How does a TOF detector work? How good of a measurement can you obtain with today's TOF detector technologies?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 297,
+    "question": "What is different about electrons that leads to a change in the Bethe-Bloch equation in order to describe their dE/dx distribution?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 298,
+    "question": "Does the electron have a MIP region?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 303,
+    "question": "Describe the FRIB accelerator. The goals of experiments at FRIB are closely related to astrophysical questions. Can you describe an example?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 309,
+    "question": "How do we measure muon energies for muons in the TeV range?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 310,
+    "question": "For an EM calorimeter, what is the meaning of radiation length? Critical energy? Moliere radius? Is the critical energy the same for electrons and muons?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 311,
+    "question": "How can dE/dx curves be used for particle ID?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 312,
+    "question": "Consider a muon. Sketch dE/dx vs gamma*beta. Describe the features. Can you write down the Bethe-Bloch equation?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 313,
+    "question": "Consider a muon. Sketch dE/dx vs gamma*beta. Describe the features. Can you write down the Bethe-Bloch equation?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 314,
+    "question": "Consider a muon. Sketch dE/dx vs gamma*beta. Describe the features. Can you write down the Bethe-Bloch equation?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 320,
+    "question": "Describe electromagnetic calorimeters. How long does an EM calorimeter need to be? What is a homogeneous calorimeter? What is a sampling one?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 321,
+    "question": "What is a reasonable thickness for the lead sheets in a EM sampling calorimeter?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 322,
+    "question": "Describe hadronic calorimeters. What absorber would you use? How thick would you make the slabs?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 325,
+    "question": "Compute the average number of interactions per bunch crossing for a luminosity L=2.5E+31 cm^-2s^-1 if the total cross section is sigma=20mb and bunch crossings occur every 4 micro-s",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 326,
+    "question": "Roughly, what is the probability of having zero interactions in a bunch crossing for the previous question?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 327,
+    "question": "Explain the present proposed raison d'\u00eatre for the International Linear Collider (ILC). Why is this collider linear?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 334,
+    "question": "How to make a polarized proton target? What about a polarized neutron target?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 343,
+    "question": "How do you make a polarized proton beam?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 345,
+    "question": "How does a Compton polarimeter work?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 346,
+    "question": "What is an ECR ion source?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 347,
+    "question": "What is a bolometer?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 348,
+    "question": "What is a Siberian Snake?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 350,
+    "question": "What is the LPM effect?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 351,
+    "question": "There are three standard ways to directly measure a particle velocity. What are they?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 359,
+    "question": "How do you produce an antiproton beam?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 360,
+    "question": "What is pulse shape discrimination?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 361,
+    "question": "How do neutrons interact with matter and how can we detect them?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 362,
+    "question": "How can we measure the neutron skin of a heavy nucleus?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 363,
+    "question": "What is Bremsstrahlung?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 385,
+    "question": "What is the Askaryan effect? What is it used for?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 386,
+    "question": "Consider a direct WIMP search. You want to shield your detector from Cosmic Rays, so you go deep underground. How deep do you need to go?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 387,
+    "question": "How do you produce a positron beam?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 404,
+    "question": "Most detectors use solenoid magnets to bend particle trajectories. However, Atlas uses a toroid instead. Why?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 409,
+    "question": "In a scintillator detector, when an excited molecule de-excites, it may release photons with a wavelength that excites other molecules rather than escapint to the PMTs. How can we ensure this doesn't happen?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 427,
+    "question": "If the LHC is producing Dark Matter, why not just put a WIMP detector in the ground underneath CMS and look for WIMPS that way?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 430,
+    "question": "What are the approximate rates of the CMS trigger by level?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 436,
+    "question": "Why do B physics at a hadron collider? Especially when the environment is so much messier than that at B-factories (e+e- colliders)?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 437,
+    "question": "Why do B physics at a hadron collider? Especially when the environment is so much messier than that at B-factories (e+e- colliders)?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 442,
+    "question": "In collider experiments, the polar angle theta is expressed in terms of rapidity or pseudorapidity. Why not use theta directly?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 447,
+    "question": "What are typical values for: momentum resolutions, ECAL resolutions, HCAL resolutions, and spatial resolution of silicon and ionization detectors?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 448,
+    "question": "When cosmic rays shower in the atmosphere, do we observe more mu+ or mu-?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 450,
+    "question": "How does a Time-Projection Chamber (TPC) work?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 451,
+    "question": "What is a micromega detector?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 457,
+    "question": "How can you measure the eff of a detector?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 458,
+    "question": "What is the rate of random coincidences between N detectors?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 459,
+    "question": "Why is the radiation length for EM X_0 smaller than the interaction length for the strong force lambda_I?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 460,
+    "question": "Radiation units? Typical values?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 461,
+    "question": "Describe a balometer and its typical usage",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 467,
+    "question": "Describe the EIC. How will it provide a 3D view of the proton? What are its most important features?",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 484,
+    "question": "A major discovery at RHIC was the production of a \u201cperfect fluid\u201d with sheer viscosity approaching zero. Explain what they were seeing and why this is very exciting",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 486,
+    "question": "What is a Free Electron Laser",
+    "hint": "",
+    "category": "Accelerators"
+  },
+  {
+    "id": 487,
+    "question": "What sets the Cherenkov threshold? What sets the opening angle of a Cherenkov ring? Roughly, how does the Cherenkov flux vary with wavelength? What wavelength range do we usually use to detect Cherenkov light?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 525,
+    "question": "Take a gamma source that emits 2 photons, each 1 MeV. Place that source in a kiloton TPC, and then place it in front of a small scintillator. Draw the energy distributions you would measure from each.",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 528,
+    "question": "What limits your resolution in a Si tracker? Suppose you had infinite funding. How would you arrange your tracker layers? Would you place many of them very closely? Few of them? Spaced apart?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 529,
+    "question": "Why would a doctor use a proton therapy instead of gamma ray therapy to irradiate a tumor?",
+    "hint": "",
+    "category": "Detectors"
+  },
+  {
+    "id": 530,
+    "question": "If I were a dentist, what x-ray source would I use for medical imaging?",
+    "hint": "",
+    "category": "Detectors"
+  }
+]

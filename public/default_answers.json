@@ -1,0 +1,490 @@
+[
+  {
+    "id": 1,
+    "expected_answer": "There are several reasons why we need color. \nThe first one is that we observe that in comparison ee->qq has a product of 3 bigger than expected (specially in comparison with ee->mu mu). This is a result of multiplicative factor of 3 from the color.\nAdditionally, we have the the historical reason for the decay of the Delta^{++} state. We were expecting it to be forbidden by Pauli's exclusion principle, but it is not (because the color wf avoids the crossing besides it is completely symmetric to quark exchange).\nFinally the H decay to bb or to tau tau also gives you the factor of 3."
+  },
+  {
+    "id": 4,
+    "expected_answer": "The tau lepton decays first to a nu + W and then the W decays hadronically.\nThe reason why the decay occurs mostly to 2 pions instead of one is because of the parity constraints in the hadronization process."
+  },
+  {
+    "id": 6,
+    "expected_answer": "Because the decay happens via the weak interaction, the charged currents in the weak force have to conserve the CVC. Hence the lepton and the neutrino have to have opposite parity. HELICITY SUPPRESSED.\nBut the parity of the neutrino is always left handed, which makes it harder for the electron to have that particular handiness."
+  },
+  {
+    "id": 7,
+    "expected_answer": "When you have a pair of hadrons colliding, and one of the quarks meets an antiquark from the other and annihilate in a gamma."
+  },
+  {
+    "id": 14,
+    "expected_answer": "Because they don't have anything smaller to decay to that doesn't change the flavor."
+  },
+  {
+    "id": 15,
+    "expected_answer": "So the trick is that you must always eat the gamma (because it doesn't matter... you wont stop the gamma), throw the neutron source away (although depends on the energy), put the beta on the pocket and hold the alpha."
+  },
+  {
+    "id": 16,
+    "expected_answer": "Basically is an electron that is in an outer shell of the nuclei and gets expulsed because of an energetic reconfiguration. For heavy nucley almost always there is an associated gamme."
+  },
+  {
+    "id": 29,
+    "expected_answer": "strong coupling α_s decreases as the momentum transfer Q² increases, so that quarks suffer from color confinement unless the energy is infinite."
+  },
+  {
+    "id": 35,
+    "expected_answer": "The QED coupling at low energies is 1/137. But at bigger enegies (i.e. the mass of the Z) we get ~1/128."
+  },
+  {
+    "id": 37,
+    "expected_answer": "The existence of nuclei... otherwise they would just break apart given the EM repulsion in between protons."
+  },
+  {
+    "id": 39,
+    "expected_answer": "Because Bremsstrahlung cross-section scales like 1/m^2 (in other words the energy radiated by a particle because of acceleration degrades like 1/m^4)."
+  },
+  {
+    "id": 41,
+    "expected_answer": "There are many pathways for interacting with the detector.\nFor energies after the critical energy, one of the main mechanisms for energy deposition is the Bremsstrahlung.\nBut it also has ionization and excitation of nearby detectors.\n"
+  },
+  {
+    "id": 46,
+    "expected_answer": "Normally muons, pions, Klongs, omega"
+  },
+  {
+    "id": 53,
+    "expected_answer": "Basically the transition probability is:\n$$\\Gamma = \\frac{2\\pi}{\\hbar}\\|\\langle f| H|i\\rangle\\|^2\\rho(E)$$ "
+  },
+  {
+    "id": 59,
+    "expected_answer": "Inverting the quantum numbers -> making them antiparticles.\nMaximally violated by the weak interaction."
+  },
+  {
+    "id": 61,
+    "expected_answer": "Its a transformation that inverts the sign of all of the coordinate axis."
+  },
+  {
+    "id": 64,
+    "expected_answer": "Chirality is the projection of the Hypercharge, i.e. the component of the strong force. \nThe expression goes like (1$\\pm\\gamma^5) = P_{R/L}$.\nThe same as helicity for charged particles."
+  },
+  {
+    "id": 68,
+    "expected_answer": "The spin, relativistic corrections, and recoil."
+  },
+  {
+    "id": 71,
+    "expected_answer": "So basically the Mott scattering formula can be modified in two forms:\n- By adding the Form factor F(q^2) to account for the charge's spatial distribution.\n- Bi adding the (cos^2(t/2) - Q^2/2m_p sin^2(t/2))"
+  },
+  {
+    "id": 80,
+    "expected_answer": "x = Q^2/(2p2*q)\nBut if \nM^2 = p^2 -> Q = 2pq."
+  },
+  {
+    "id": 84,
+    "expected_answer": "The less x, the more 'inelastic' the collision, so that we can have a better understanding on what is going on inside the nucleons. \nAt high values of x, the contribution from gluons to the PDF is rather small because the propagator has the shape (1/q^2) which ends up suppressing contributions from qq pairs (which come from the sea quarks)."
+  },
+  {
+    "id": 86,
+    "expected_answer": "This isn't fully understood. But at large scales, the x->1 tends to be somewhat a elastic scattering. \nGiven that, the sea quarks become irrelevant and we are left only wit h the valence quark distributions. And at x -> 1 this would mean that most of the momentum is owned by one of them. So the other parties in the proton get excluded by Pauli's principle."
+  },
+  {
+    "id": 91,
+    "expected_answer": "Pseudoscalar mesons have spin state 0 but their parity eigenstate is (-1) while vector mesons have spin state 1."
+  },
+  {
+    "id": 93,
+    "expected_answer": "Because of the spin-spin interaction part of the strong force."
+  },
+  {
+    "id": 96,
+    "expected_answer": "This non abelian comes from the fact that SU(3) is not permutationally symmetric so that the order in which gluons act on a state determines the physical outcome.\nOn a broader view, this means that gluons can self interact (and hence can anti-screen color)."
+  },
+  {
+    "id": 99,
+    "expected_answer": "Because the structure of the strong force is SU(3), i.e. (N^2-1) generators.\nThe extra gluon would be color neutral and hence there would be no color confinment."
+  },
+  {
+    "id": 101,
+    "expected_answer": "No they cant because of color confinement. If we had U(3) instead, there would be a color neutral gluon and we would be a single big nuclei."
+  },
+  {
+    "id": 105,
+    "expected_answer": "There are several ways.\nThe most naive one is using inclusive ee collisions to search for the QCD correction factor.\nBut things like jet constraining, decays of the J/PSI by taking the ratio of hadronic vs muon decay."
+  },
+  {
+    "id": 110,
+    "expected_answer": "This is explainable by using the fact that the weak interactions are of nature V-A. "
+  },
+  {
+    "id": 111,
+    "expected_answer": "The main reason is that the weak interaction maximally violates parity symmetry, at is was shown experimentally by Wu using the decay of 60Co (1957).\nThis led to our understanding of it being an V-A like coupling (the coupling looks like u gamma^mu(1-gamma^5) bar u.\nAdditionally, the weak interaction mixes channels, which implies that there is some CP violation (in meson mixing... i.e. K and B oscillations). \n\nOther thing is that because the bosons are so heavy, the effective range is basically zero (~10^-3 fm) and so it looks looks like a contact like interaction."
+  },
+  {
+    "id": 112,
+    "expected_answer": "Because of the form of the coupling. The weak interaction maximally violates parity."
+  },
+  {
+    "id": 121,
+    "expected_answer": "Yes, we can do neutrino CC deep inelastic scattering."
+  },
+  {
+    "id": 124,
+    "expected_answer": "The PP cycle is one of the two main chains the sun's fusion has for generating radiation. It has mainly tree branches PP(1-3), but the main one (around 99% of the energetic contribution) goes like: \npp-> ve+2H+e^+.\n2H + p -> 3H + gamma.\n3H + p -> 4He + 2p.\n\nThe other branches involve more complicated scaling going up to Li."
+  },
+  {
+    "id": 128,
+    "expected_answer": "Okay."
+  },
+  {
+    "id": 133,
+    "expected_answer": "Because we haven't found CP violation and we have the CPT symmetry conservation."
+  },
+  {
+    "id": 134,
+    "expected_answer": "Lorentz invariance of the Lagrangian."
+  },
+  {
+    "id": 144,
+    "expected_answer": "4 independent parameters."
+  },
+  {
+    "id": 145,
+    "expected_answer": "Because the CKM matrix is highly diagonal, so generational changes are Cabbibo suppressed."
+  },
+  {
+    "id": 147,
+    "expected_answer": "The CKM has 4 free params. \nThe Wolfestein parametrization is just a way of getting the 4 physical params to correspond to physical observables.... so for example, eta represents the CP violation, and lambda directly related to the Cabbibo angle (lambda=cos(theta)).\n\nHere the CP violation (up to order 4) only appears in the V_td and Vub double-cabbibo suppressed."
+  },
+  {
+    "id": 148,
+    "expected_answer": "Kaon mixing happens because the mass eigenstate of the quarks is different from the weak eigenstate, which is how they decay.\nThis is how CP violation was discovered."
+  },
+  {
+    "id": 149,
+    "expected_answer": "Because of the decay mode...\nKs decays to two pions, while Kl decays to three pions. Hence, the phase space might be too tight. \nHowever, sometimes Ks also decays to three pions (direct CP violation)."
+  },
+  {
+    "id": 158,
+    "expected_answer": "The W decays either to flavour mixing in quarks in the hadronic sector, or to (l$\\nu$) in the flavour sector.\nBasically decays to hadrons around 70% of times and to leptons ~30%.\nThe reason why is mostly the color factor."
+  },
+  {
+    "id": 163,
+    "expected_answer": "The Z boson decays to either ll (~10% of times) to invisible neutrinos (~20%) and then to qq (same flavour) in the weak sector.\nRemember the current of the Z looks like (gV-gA) so the cross section has the shape gA^2 + gV^2 where gA = T_3 and gV = T3 - 2Qsin(tw)."
+  },
+  {
+    "id": 164,
+    "expected_answer": "This is a spicy question because its misleading. Basically no, but yes.\nThe coupling shapes are very different and the fact that the gamma couples universally and the coupling for Z is ~ $Y_3 - 2Q\\sin(\\theta_W)$.\nThis basically means that the right chirality particles won't participate.\n\nHowever, by pure coincidence... if you happen to be at high enough energies, you could just replace with the with a Z."
+  },
+  {
+    "id": 169,
+    "expected_answer": "The W has spin 1. And charge (+-).\nSo it couples to things like gamma gamma. quark anti quark (67), and lepton+neutrino (10%)."
+  },
+  {
+    "id": 170,
+    "expected_answer": "The top quark is the only quark that is so heavy that it decays before there is enough time for the strong force hadronizes the quark."
+  },
+  {
+    "id": 171,
+    "expected_answer": "Because they are so massive that they decay faster via the weak force (10^-25s) which is bigger than the hadronization time scale (10^-23s)."
+  },
+  {
+    "id": 178,
+    "expected_answer": "Because they decay faster through the weak interaction."
+  },
+  {
+    "id": 181,
+    "expected_answer": "The outcome photons could be entangled (polarization) to achieve a total angular momentum of -1 which would explain the parity argument."
+  },
+  {
+    "id": 182,
+    "expected_answer": "It means that angular momentum should be conserved in vertexes.\n"
+  },
+  {
+    "id": 185,
+    "expected_answer": "A PMT is a photo multiplying tube... it has several parts but the idea is very simple. To have a material with the right ionization energy to release an electron at the particular gamma thats target.\nThen the electron is accelerated using a voltage difference... and passed through 6-7 dynodes (stages) that start liberating around 6-7 electrons per interaction, so the final gain is of orders of 10^7."
+  },
+  {
+    "id": 191,
+    "expected_answer": "Think of the Work function of Si (3.6eV)"
+  },
+  {
+    "id": 192,
+    "expected_answer": "In the case of EM showers, it is Moliere's radius (R~21X_0/Ec, where x0  radiation length (X0~180A/Z^2).\nFor hadronic showers, is way more complicated. In general they are collimated."
+  },
+  {
+    "id": 194,
+    "expected_answer": "It is a detector that uses induced charges into a (normally gas) material, and count the number of liberated electrons."
+  },
+  {
+    "id": 195,
+    "expected_answer": "Bremstrahlung, scattering (electrons via townsend avalanche), and auger."
+  },
+  {
+    "id": 200,
+    "expected_answer": "This is the idea of adding a quenching gas.\nThere are several reasons why to add quenchers:\n- They re-absorb the UV (~5eV) $\\gamma$ radiated from things like ionization and Bremsstrahlung.\n- They improve ion drifting velocity."
+  },
+  {
+    "id": 202,
+    "expected_answer": "A drift chamber works by having an EM field that attracts the electrons towards anodes while the cathode attracts the ions (that moves way slower).\n\nSo several factors are important... for instance, the death time, the gas itself, kinetic energy, impurities, e.t.c."
+  },
+  {
+    "id": 204,
+    "expected_answer": "Because there is an angular correlation in between the photons, so we can add template matching."
+  },
+  {
+    "id": 205,
+    "expected_answer": "We used the golden channel (H->ZZ->4l) and higgs to digamma. LEP excluded m_H < 114.4 GeV (e⁺e⁻ → ZH search). Tevatron excluded ~160–170 GeV (WW* channel sensitivity). Also loop correction searches on the W and the Z mass."
+  },
+  {
+    "id": 206,
+    "expected_answer": "Because of the different couplings to leptons and bosons correlates directly with the mass."
+  },
+  {
+    "id": 219,
+    "expected_answer": "Infinite nuclear matter is this model in where we take saturation. The number of protons and neutrons interacting solely through the strong nuclear force, with no Coulomb repulsion or surface effects"
+  },
+  {
+    "id": 232,
+    "expected_answer": "This is the difference between muonic deuterium radii and PREXII (which is parity violating proton electron scatter)."
+  },
+  {
+    "id": 246,
+    "expected_answer": "This is a hard task. Normally, you can't polarize protons on the flight because electron magnetic moment is way bigger than the magnetic moment of protons.\nSo you must use the generation process. \nTake hydrogen and polarize the atoms (via things like optical pumping or passing them through some magnetic field) so that valence electrons transfer the polarization to the protons. Then ionize the atoms."
+  },
+  {
+    "id": 255,
+    "expected_answer": "An axion is a solution that arised from the strong CP problem. \nThe idea is that via strong EM fields, axions should interact and mediate vertexes virtually with Photons. \n"
+  },
+  {
+    "id": 261,
+    "expected_answer": "The LDM is called like this because it models the surface term in the same way we expect a droplet of water to retain tension energy.\nComes from the fact that in water, basically each molecule only interacts with the 12 closest molecules."
+  },
+  {
+    "id": 270,
+    "expected_answer": "1. Radiation damage\n2. UV for dark counts.\n3. Miss-ID."
+  },
+  {
+    "id": 272,
+    "expected_answer": "The problem is Higgs naturalness (why doesn't the Higgs have a lot of loop corrections at high orders in such a way that the mass is way bigger).\nThe proposal was taking a super-partner of each particle to have a broken symmetry in a way that loop contributions are cancelled.\nBut I think this was mostly ruled out because we were expecting the new masses to have orders of EW mass."
+  },
+  {
+    "id": 281,
+    "expected_answer": "The invariant mass of the J/psi (cc) is ~3.1GeV and the mass of the upsilon (bb) is around 9.5GeV. \nSo to a first sight, this is basically twice the mass of the composers."
+  },
+  {
+    "id": 290,
+    "expected_answer": "Just by studying the distribution of recoiled energy in quasi elastic scattering of ep collisions. \nNote the broading is also what happens with x>1."
+  },
+  {
+    "id": 296,
+    "expected_answer": "Given that the two pions are produced back-to-back, but keep having the pT as well."
+  },
+  {
+    "id": 306,
+    "expected_answer": "Fermi energy, and short range correlations."
+  },
+  {
+    "id": 310,
+    "expected_answer": "Radiation length is how much d a particle travels before reducing the energy in a factor of 1/e. Normally particles stop in around 20Xo.\nGoes like 180A/Z^2.\nThe Moliere radius is around 9Xo/7, estimates how big is 90% of the shower contained in. \nNo, the critical energy for electrons is much smaller as radiative energy losses become more important before for lighter particles, for an electron is ~10MeV, while for a muon is order 100Gev.\n"
+  },
+  {
+    "id": 315,
+    "expected_answer": "The main process for generating energy in the sun is the pp-chain. There are 3 processes in the pp chain, but the first type takes almost all of the energy production. The mechanism is very simple:\n$$p + p \\rightarrow \\nu_e + e^- + ^2H$$\n$$p + ^2H \\rightarrow\\  ^3He + \\gamma$$\n$$^3He + ^3He \\rightarrow ^4He + 2p$$\n\nThe others two imply lower cross-section because they imply we get to $^8Be$ and pass by $^7Li$.\nIt takes a long time, like 100k years for a $\\gamma$ to make it to the earth because the optical depth is very high (mean path very small). On the other hand the only effect for neutrinos is the oscillation, so they can make it here (the high energy ones -> MSW effect) in around around 10 mins"
+  },
+  {
+    "id": 318,
+    "expected_answer": "So for WIMP there are three possibilities:\n- direct (DM scatters a SM)\n- Indirect (DM anihillates)\n- Production."
+  },
+  {
+    "id": 332,
+    "expected_answer": "You use vertex reconstruction (for bb identification) and jet classification (to distinguish) between the particle (which normally has a l^-) and the antiparticle  (which normally has a l^+).\n"
+  },
+  {
+    "id": 337,
+    "expected_answer": "Just note that the parity of the pions is negative (because they are pseudoscalars). So the k1 decays mostly to 2pions (Ks) so has positive party, on the other hand, Kl decays to 3 pions."
+  },
+  {
+    "id": 342,
+    "expected_answer": "Katrin measures the neutrino mass by doing very precise spectroscopy of the beta decay of 3H."
+  },
+  {
+    "id": 350,
+    "expected_answer": "A relativistic correction that reduces the energy from Bremsstrahlung."
+  },
+  {
+    "id": 356,
+    "expected_answer": "It is the numerical discontinuity that happens with the $\\beta$ functions when the expansion of a force stops being perturbative."
+  },
+  {
+    "id": 357,
+    "expected_answer": "The strong CP problem is trying to explain the small order of the CP violation phase in the strong sector besides there can be a contribution in the mixing of the force, and Dirac's masses. \nWe are observing that the contributuion from the strong force is of order 10^(-10)."
+  },
+  {
+    "id": 361,
+    "expected_answer": "Most of the neutrons interactions with matter are either nuclear reactions for neutron capture (which is resonant) or via things like elastic scattering.\nAt higher energies, this is doable because of DIS."
+  },
+  {
+    "id": 378,
+    "expected_answer": "Several options:\n- Bound a mu^+ with an e and do spectroscopy.\n- Anomalous g-2 of the muon -> Study larmor precesion."
+  },
+  {
+    "id": 380,
+    "expected_answer": "Resonance fluorescense is the method of studying couplings of different energy scales of atomic systems... The do electron capture (which emits a neutrino). The idea is excite an atom and wait for it to emit a $\\gamma$. \nBy detecting the emitted polarization of the $\\gamma$ they can infer the angular momentum of the neutrino... which was basically always left."
+  },
+  {
+    "id": 388,
+    "expected_answer": "They are a supposed to be particles that couple in the same vertex both quarks and leptons.\nIn principle they need color and charge (and that's why they don't solve DM in minimal models).\nThey could potentially break LFU / and explain several flavor anomalies.\nThey are being searched at colliders but the current limits are around TeV."
+  },
+  {
+    "id": 390,
+    "expected_answer": "The delta++ decays to a pion and a proton. \nBecause the decay happens mostly through the strong force, it happens very fast."
+  },
+  {
+    "id": 391,
+    "expected_answer": "Done.\nThere is a drell yan like."
+  },
+  {
+    "id": 396,
+    "expected_answer": "Lh and Rh"
+  },
+  {
+    "id": 398,
+    "expected_answer": "Basically, we need a tool to let us cancel divergences.\n"
+  },
+  {
+    "id": 399,
+    "expected_answer": "The energy of the deuterium is too small (~2.22MeV), which is too shallow to allow for excited states."
+  },
+  {
+    "id": 401,
+    "expected_answer": "No, if it was only S several things would be different:\n- S state is a perfectly spherical nuclei, but we know the deuterium is not (the quadrupole moment isn't zero).\n- The magnetic moment deviates (is smaller) from the one particle limit that we would expect if it was a pure S state.\n"
+  },
+  {
+    "id": 402,
+    "expected_answer": "All magic nuclei have Jp = 0+.\nSince the initial nuclei closes 1d3/2, when we excite the next nuclei, it lands in 1f7/2."
+  },
+  {
+    "id": 403,
+    "expected_answer": "Breading modes, rotational modes (weisskpoff model), giant resonances."
+  },
+  {
+    "id": 418,
+    "expected_answer": "By doing things like elliptic flows, jet quenching, jet quakes, and so on."
+  },
+  {
+    "id": 425,
+    "expected_answer": "Bascially, we have the spin dependent interactions, that act like an vector-axial coupling (Z like) and the spin independent ones (vector or axial couplings).\n\nWe normally need unpaired nucleons to be able to probe the interaction.\nThe independent searches are closer to the neutrino floor."
+  },
+  {
+    "id": 434,
+    "expected_answer": "Axions (and ALPs): These are pseudo-scalars ($J^P = 0^-$). They arise as Goldstone bosons from the spontaneous breaking of a global $U(1)_{PQ}$ symmetry (the Peccei-Quinn symmetry) designed to solve the Strong CP Problem.Dark Photons ($A'$): These are vectors ($J^P = 1^-$). They are the gauge bosons of a new hidden sector $U(1)_D$ symmetry. Unlike the axion, which is a derivative of a scalar field, the dark photon is a \"heavy\" version of the standard photon."
+  },
+  {
+    "id": 442,
+    "expected_answer": "Because that would make it speed dependent, on the other hand, we need the values to be Lorentz invariant quantities (like the pseudorapidity)."
+  },
+  {
+    "id": 446,
+    "expected_answer": "It decreases (exponentially), but has several peaks at the bound states of the quarks, and the Z. "
+  },
+  {
+    "id": 448,
+    "expected_answer": "More mu^+ because of charge conservation. Most of the atmosferic stuff are protons."
+  },
+  {
+    "id": 449,
+    "expected_answer": "It is having a measurement of different PDF values at low x for DIS between deuterium/tritium and heavy nuclei.\nThe most accepted explanation seems to be the arisal of unexplained SRCs among the quarks."
+  },
+  {
+    "id": 451,
+    "expected_answer": "It's a micromesh gas detector, basically a set of ~50 micras of drift chamber."
+  },
+  {
+    "id": 459,
+    "expected_answer": "Because the hadronic interaction cross section is less than the one from EM interactions."
+  },
+  {
+    "id": 461,
+    "expected_answer": "This is a superconductor detector put at critical temperature so that when a particle deposists energy via ionization... it changes its temperature and hence, its resistance."
+  },
+  {
+    "id": 465,
+    "expected_answer": "Gluon saturation is what we observe at high energies but low x, in where we observe that the PDF content is mostly contained by gluons."
+  },
+  {
+    "id": 466,
+    "expected_answer": "Electron EDM: Precision spin-precession measurements in heavy atoms/molecules, now dominated by heavy polar molecules (e.g. ThO, HfF⁺) with huge internal effective electric fields and long coherence times.\nNeutron EDM: Ultra-cold neutron storage in combined E and B fields, using Ramsey resonance to detect tiny E-correlated shifts in the neutron’s Larmor precession frequency.\nProton EDM: Proposed frozen-spin storage rings where a proton EDM would cause a slow build-up of vertical polarization, read out by precision polarimetry over long storage times."
+  },
+  {
+    "id": 480,
+    "expected_answer": "Only low energy neutrinos oscillate. High energy neutrinos convert adiabatically to nu_2 because of matter interactions, so by the moment they get out of the sun they have already converted and no oscillations are done."
+  },
+  {
+    "id": 483,
+    "expected_answer": "Remember x bj represents the fraction of the energy carried by the nucleon. \nOf course in deep inelastic scattering, we have 0< x bj < 1. In this sense, it is only valid for off-shell free nucleons.\n\nHowever if the scatter happens in an elastic scatter manner, this could be measured. \nIf the nucleon (mostly ion the valence space) has a kinetic energy and is moving towards the probe... This is call Fermi energy effect.\nOther option is to have Short Range Correlations (SRC).\n "
+  },
+  {
+    "id": 489,
+    "expected_answer": "Pions, which decay into muons and muon neutrinos "
+  },
+  {
+    "id": 492,
+    "expected_answer": "The formula for the nuclear radii (normally used) goes like \n$$r_0A^{1/3}$$\n\nThere are many reasons why this is not right. One of them being that this is supposing saturated matter (uniform density) without considering the neutron skin."
+  },
+  {
+    "id": 493,
+    "expected_answer": "Around 0.16 A/fm^3"
+  },
+  {
+    "id": 506,
+    "expected_answer": "Collective oscillation of nucleons in the nucleus, order ~10 MeV.\nThey can't be explained by single-particle behaviours. So they come from collective forces, but they dont vary much with nuclear structure.\nCan be excited by photons or hadrons. Characterized by a large cross-section and a broad width."
+  },
+  {
+    "id": 510,
+    "expected_answer": "It is a way to self-consistently find solutions to the mean field Schrodinger eq."
+  },
+  {
+    "id": 513,
+    "expected_answer": "There are two main approaches... \n- Study Deuterium atoms.\n- Do NN scattering to the simplest case."
+  },
+  {
+    "id": 522,
+    "expected_answer": "r-processes (alpha capture)"
+  },
+  {
+    "id": 531,
+    "expected_answer": "The giant dipole resonance (GDR) is a collective motion of p and n where both act like incompressible fluids.\n10-25 MeVs and it does not decay to gamma but to nucleon separation energies."
+  },
+  {
+    "id": 532,
+    "expected_answer": "They are basically, the equivalent of a Hartree-Fock sp wavefunction, but in the context of demormations."
+  },
+  {
+    "id": 535,
+    "expected_answer": "In SLAC."
+  },
+  {
+    "id": 536,
+    "expected_answer": "When the impact parameter is big, but the energy is big enough to overcome the Coulomb potential. The ions start dancing."
+  },
+  {
+    "id": 538,
+    "expected_answer": "Some clues are related to the fact that both alpha (1/137) and g_W (1/30) are very similar, and that if only the gamma and nu exchange in e+e- -> W+W- we would have always increasing probability (which doesn't math out)."
+  },
+  {
+    "id": 539,
+    "expected_answer": "The electron g-2."
+  },
+  {
+    "id": 540,
+    "expected_answer": "It is when a hadron (normally used for quarkonia) is generated product of hadronization (i.e. feet down) vs from the initial interaction itself (i.e. non-prompt)."
+  },
+  {
+    "id": 543,
+    "expected_answer": "You take data at various angles... Then compare the xs between Mott's scattering, and Rutherford's formula. "
+  },
+  {
+    "id": 557,
+    "expected_answer": "We know they are left handed because they only participate in the weak interaction, which only applies to either massive right handed or left handed fields.\nBut experimentally, using the experiment with Europium via electron capture."
+  }
+]

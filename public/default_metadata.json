@@ -1,0 +1,3901 @@
+[
+  {
+    "id": 1,
+    "category": "QCD & Strong",
+    "hint": "Cross section of ee->qq/ee->/mu/mu and spin statistics of quark wf",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 2,
+    "category": "QCD & Strong",
+    "hint": "final state radiation - tri-jet events",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 3,
+    "category": "QCD & Strong",
+    "hint": "Nonabelian self-interaction",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 4,
+    "category": "Electroweak & Higgs",
+    "hint": "Primary decay modes: tau -> pi pi^0 nu_tau, tau -> pi + nu_tau, RHO RESONANCE -- 800 MeV",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 5,
+    "category": "Particle Basics",
+    "hint": "Different signs, can cancel leading order diagrams",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 6,
+    "category": "Electroweak & Higgs",
+    "hint": "electrons are almost massless therefore chirality is like helicity and you don't have right handed particles interacting with the weak force",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 7,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 8,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 9,
+    "category": "Symmetries & QN",
+    "hint": "CP violation",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 10,
+    "category": "Neutrinos & Flavor",
+    "hint": "expect only electron neutrinos but we see 1/3 as many as we expect",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 11,
+    "category": "Electroweak & Higgs",
+    "hint": "Gets right handed couplings from mixing with U(1)A gets left handed couplings from weak SU(2)",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 12,
+    "category": "Particle Basics",
+    "hint": "massive bosons are harder to make 1/m^2",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 13,
+    "category": "Neutrinos & Flavor",
+    "hint": "mass squared differences are needed for the probability",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 14,
+    "category": "QCD & Strong",
+    "hint": "pions are the lightest... where would you decay into",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 15,
+    "category": "Detectors",
+    "hint": "Eat gamma (bc doesn't matter where you are and they penetrate), pocket beta or alpha (doesn't penatrate skin), chuck netruons (scary!)",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 16,
+    "category": "Detectors",
+    "hint": "electron that gets knocked out by secondary gamma.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 17,
+    "category": "Nuclear Structure",
+    "hint": "closed nucleon shells -- 4He, 16Oxygen, 208Pb, 40Ca",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 18,
+    "category": "BSM & Dark Matter",
+    "hint": "gamma rays from the antimatter matter boundary",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 19,
+    "category": "Nuclear Structure",
+    "hint": "Stability of Helium-3",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 20,
+    "category": "Detectors",
+    "hint": "HCal a lot of energy goes into breaking up nuclei -- depleated uranium so you get photons from the fission",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 21,
+    "category": "Detectors",
+    "hint": "Look up Bethe-Bloch",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 22,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 23,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 24,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 25,
+    "category": "Particle Basics",
+    "hint": "12 fermion masses, 3 gauge strenghts, two H parameters, 4 PMNS, 4 CKM, CP violating phase --> 26",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 26,
+    "category": "Neutrinos & Flavor",
+    "hint": "Limits on # of neutrinos: Z width",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 27,
+    "category": "Neutrinos & Flavor",
+    "hint": "re why: needed to explain why G_F looked different for e-nu_e coupling and u-d coupling. Also, different coupling strengths for us and ud.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 28,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 29,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 30,
+    "category": "Neutrinos & Flavor",
+    "hint": "top doesn't, decays too quickly",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 31,
+    "category": "QCD & Strong",
+    "hint": "universal functions representing a measure of the probability density that an outgoing parton produces a hadron h",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 32,
+    "category": "QCD & Strong",
+    "hint": "A jet is a narrow cone of hadrons and other particles produced by the hadronization of a quark or gluon in a particle physics or heavy ion experiment.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 33,
+    "category": "Electroweak & Higgs",
+    "hint": "mGamma = 0, mZ = 91 GeV, mW = 80 GeV, mH = 124 GeV. Spin of photon, Z, W = 1, Spin of H = 0",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 34,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 35,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 36,
+    "category": "Particle Basics",
+    "hint": "proton",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 37,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 38,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 39,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 40,
+    "category": "Detectors",
+    "hint": "dE/dX proportional to Z",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 41,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 42,
+    "category": "Detectors",
+    "hint": "1/m^2 dependence",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 43,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 44,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 45,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 46,
+    "category": "Detectors",
+    "hint": "K, pi, n",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 47,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 48,
+    "category": "QCD & Strong",
+    "hint": "pions, kaons, etas...",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 49,
+    "category": "Detectors",
+    "hint": "B prodcued at pp collisions (primary vertex) can live long enough to travel ~mm and then decay (secondary vertex). Distinguish them with good enough spatial resolution",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 50,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 51,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 52,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 53,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 54,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 55,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 56,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 57,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 58,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 59,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 60,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 61,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 62,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 63,
+    "category": "Particle Basics",
+    "hint": "alpha^2 (1+cos^2 theta) / 4s",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 64,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 65,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 66,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 67,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 68,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 69,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 70,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 71,
+    "category": "QED & Scattering",
+    "hint": "Spin",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 72,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 73,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 74,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 75,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 76,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 77,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 78,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 79,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 80,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 81,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 82,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 83,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 84,
+    "category": "Neutrinos & Flavor",
+    "hint": "What is the meaning of x?",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 85,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 86,
+    "category": "DIS & PDFs",
+    "hint": "They are fermions anyway.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 87,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 88,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 89,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 90,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 91,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 92,
+    "category": "QCD & Strong",
+    "hint": "symmetry isn't exact",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 93,
+    "category": "QCD & Strong",
+    "hint": "spin-spin interaction",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 94,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 95,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 96,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 97,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 98,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 99,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 100,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 101,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 102,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 103,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 104,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 105,
+    "category": "QCD & Strong",
+    "hint": "hadronic decays of tau, bound states of ccbar, bbar, DIS, jet proudction in e+e-",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 106,
+    "category": "Neutrinos & Flavor",
+    "hint": "asymptotic freedom",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 107,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 108,
+    "category": "QCD & Strong",
+    "hint": "0 - color is conserved",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 109,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 110,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 111,
+    "category": "QCD & Strong",
+    "hint": "Symmetry violations.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 112,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 113,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 114,
+    "category": "Particle Basics",
+    "hint": "muon decay",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 115,
+    "category": "Electroweak & Higgs",
+    "hint": "TWIST: ploarized muon decays",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 116,
+    "category": "Neutrinos & Flavor",
+    "hint": "Can look at tau decays to electrons and muons",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 117,
+    "category": "Neutrinos & Flavor",
+    "hint": "make pions, pions decay to muons and muon neutrinos",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 118,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 119,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 120,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 121,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 122,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 123,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 124,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "3 steps/3 chains",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 125,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 126,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 127,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 128,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 129,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 130,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 131,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 132,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 133,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 134,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 135,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 136,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 137,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 138,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 139,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 140,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 141,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 142,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 143,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 144,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 145,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 146,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 147,
+    "category": "Neutrinos & Flavor",
+    "hint": "How many free params does the CKM have?",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 148,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 149,
+    "category": "Neutrinos & Flavor",
+    "hint": "mass of K_L just barely graeter than mass of 3 pions",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 150,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 151,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 152,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 153,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 154,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 155,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 156,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 157,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 158,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 159,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 160,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 161,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 162,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 163,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 164,
+    "category": "Electroweak & Higgs",
+    "hint": "Basically no, but yes",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 165,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 166,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 167,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 168,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 169,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 170,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 171,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 172,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 173,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 174,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 175,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 176,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 177,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 178,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 179,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 180,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 181,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 182,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 183,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 184,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 185,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 186,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 187,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 188,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 189,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 190,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 191,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 192,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 193,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 194,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 3,
+    "favorite": false
+  },
+  {
+    "id": 195,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 196,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 197,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 198,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 199,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 200,
+    "category": "Detectors",
+    "hint": "Quencher",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 201,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 202,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 203,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 204,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 205,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 206,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 207,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 208,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 209,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 210,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 211,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 212,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 213,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 214,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 215,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 216,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 217,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 218,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 219,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 220,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 221,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 222,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 223,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 224,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 225,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 226,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 227,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 228,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 229,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 230,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 231,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 232,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 233,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 234,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 235,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 236,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 237,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 238,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 239,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 240,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 241,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 242,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 243,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 244,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 245,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 246,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 247,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 248,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 249,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 250,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 251,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 252,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 253,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 254,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 255,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 256,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 257,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 258,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 259,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 260,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 261,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 262,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 263,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 264,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 265,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 266,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 267,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 268,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 269,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 270,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 2,
+    "favorite": false
+  },
+  {
+    "id": 271,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 272,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 273,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 274,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 275,
+    "category": "QED & Scattering",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 276,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 277,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 278,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 279,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 280,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 281,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 282,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 283,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 284,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 285,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 286,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 287,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 288,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 289,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 290,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 291,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 292,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 293,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 294,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 295,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 296,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 297,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 298,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 299,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 300,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 301,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 302,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 303,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 304,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 305,
+    "category": "Heavy Ions & QGP",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 306,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 307,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 308,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 309,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 310,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 311,
+    "category": "Detectors",
+    "hint": "You get the particle's velocity from fitting the beta (i.e. MIP)... Then you get the particle's mass from a tracking system.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 312,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 313,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 314,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 315,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 316,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 317,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 318,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 319,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 320,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 321,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 322,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 323,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 324,
+    "category": "Heavy Ions & QGP",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 325,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 326,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 327,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 328,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 329,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 330,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 331,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 332,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 333,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 334,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 335,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 336,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 337,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 338,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 339,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 340,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 341,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 342,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 343,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 344,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 345,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 346,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 347,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 348,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 349,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 350,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 351,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 352,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 353,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 354,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 355,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 356,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 4,
+    "favorite": false
+  },
+  {
+    "id": 357,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 358,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 359,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 360,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 361,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 362,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 363,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 364,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 365,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 366,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 367,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 368,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 369,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 370,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 371,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 372,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 373,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 374,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 375,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 376,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 377,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 378,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 379,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 380,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 381,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 382,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 383,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 384,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 385,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 386,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 387,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 388,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 389,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 390,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 391,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 392,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 393,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 394,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 395,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 396,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 397,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 398,
+    "category": "Electroweak & Higgs",
+    "hint": "If we look at the scattering of longitudinal $W$ bosons, what specific particle or field must we introduce to cancel that $E^2$ growth in the amplitude, and why can't a simple \"constant\" mass term do that job?",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 399,
+    "category": "Nuclear Structure",
+    "hint": "How big/small is the energy of the deuterium",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 400,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 401,
+    "category": "Nuclear Structure",
+    "hint": "The admixture",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 402,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 403,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 404,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 405,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 406,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 407,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 408,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 409,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 410,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 411,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 412,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 413,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 414,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 415,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 416,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 417,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 418,
+    "category": "Nuclear Structure",
+    "hint": "Elliptic flows.",
+    "difficulty": 3,
+    "favorite": false
+  },
+  {
+    "id": 419,
+    "category": "Heavy Ions & QGP",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 420,
+    "category": "Heavy Ions & QGP",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 421,
+    "category": "Heavy Ions & QGP",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 422,
+    "category": "Heavy Ions & QGP",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 423,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 424,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 425,
+    "category": "BSM & Dark Matter",
+    "hint": "Is it Z like or H like?",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 426,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 427,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 428,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 429,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 430,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 431,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 432,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 433,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 434,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 435,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 436,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 437,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 438,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 439,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 440,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 441,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 442,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 443,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 444,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 445,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 446,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 4,
+    "favorite": false
+  },
+  {
+    "id": 447,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 448,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 449,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 450,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 451,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 452,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 453,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 454,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 455,
+    "category": "Heavy Ions & QGP",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 456,
+    "category": "DIS & PDFs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 457,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 458,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 459,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 2,
+    "favorite": false
+  },
+  {
+    "id": 460,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 461,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 462,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 463,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 464,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 465,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 3,
+    "favorite": false
+  },
+  {
+    "id": 466,
+    "category": "Symmetries & QN",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 467,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 468,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 469,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 470,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 471,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 472,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 473,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 474,
+    "category": "Particle Basics",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 475,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 476,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 477,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 478,
+    "category": "Electroweak & Higgs",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 479,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 480,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 481,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 482,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 483,
+    "category": "DIS & PDFs",
+    "hint": "When is the x bj valid?\nWhat can break this assumption?",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 484,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 485,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 486,
+    "category": "Accelerators",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 487,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 488,
+    "category": "QCD & Strong",
+    "hint": "Upsilon, which decay to B mesons",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 489,
+    "category": "Neutrinos & Flavor",
+    "hint": "Delta resonance to produce pions, which decay to muons, neutrinos",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 490,
+    "category": "Particle Basics",
+    "hint": "Only locally GI theories are renormalizable ('t Hooft)",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 491,
+    "category": "Electroweak & Higgs",
+    "hint": "Muon neutrino and electron scattering, ee->WW cross sections not respecting unitarity. Also, weird that W has an EM charge, implies some mixing with the QED U(1)",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 492,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 493,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 494,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 495,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 496,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 497,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 498,
+    "category": "Nuclear Structure",
+    "hint": "Single particle model predicitons for the magnetic dipole moment of odd-nuclei. since j = l +- 1/2 for the one particle, we have two possible values for each value of l. Real nuclei end up roughly in between these two bounds.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 499,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 500,
+    "category": "Nuclear Structure",
+    "hint": "A > 150",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 501,
+    "category": "QCD & Strong",
+    "hint": "A/2 would both be far away from valley of stability, prompting for more neutron emissions, which means more particles in final state, which is unfavorable from phase space considerations. On the other hand, decaying into a light and a heavy fragment means that they're both more likely to be stable.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 502,
+    "category": "Nuclear Structure",
+    "hint": "n + 235U -> 236U -> 92Kr + 142Ba + 2n + 200 MeV",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 503,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 504,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 505,
+    "category": "Nuclear Structure",
+    "hint": "EM transitions, nucleon emission requires too much energy",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 506,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 507,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 508,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 509,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 510,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 511,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 512,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 513,
+    "category": "Nuclear Structure",
+    "hint": "Simpler systems.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 514,
+    "category": "QCD & Strong",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 515,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 516,
+    "category": "Heavy Ions & QGP",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 517,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 518,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 519,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 520,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 521,
+    "category": "Neutrinos & Flavor",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 522,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 523,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 524,
+    "category": "BSM & Dark Matter",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 525,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 526,
+    "category": "Nuclear Astro & Reactions",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 527,
+    "category": "Nuclear Structure",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 528,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 529,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 530,
+    "category": "Detectors",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 531,
+    "category": "Custom",
+    "hint": "Collectivity.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 532,
+    "category": "Custom",
+    "hint": "Deformations...",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 533,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 534,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 535,
+    "category": "Custom",
+    "hint": "Bjorken scallen was discovered here.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 536,
+    "category": "Custom",
+    "hint": "Heavy ions.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 537,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 538,
+    "category": "Custom",
+    "hint": "scatterings and strength of the interaction.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 539,
+    "category": "Custom",
+    "hint": "moments.",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 540,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 541,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 542,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 543,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 544,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 545,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 546,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 547,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 548,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 549,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 550,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 551,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 552,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 553,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 554,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 555,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 556,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  },
+  {
+    "id": 557,
+    "category": "Custom",
+    "hint": "",
+    "difficulty": 1,
+    "favorite": false
+  }
+]
