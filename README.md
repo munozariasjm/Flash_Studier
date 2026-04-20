@@ -2,7 +2,7 @@
 
 I used this for studying for my Quals... hope you find it useful
 
-StudySidekick is a local-first, privacy-focused study tool designed to turn complex information into long-term knowledge. Whether you're preparing for a PhD qualifying exam, medical boards, or learning a new language, StudySidekick provides the high-end consumer experience you deserve.
+Local tool for learning. Initially meant for the Nuclear and Particle Physics quals at MIT, but can be used for anything.
 
 ## Local Development
 
@@ -92,4 +92,6 @@ For developers, you can import a JSON bundle:
 -   `s`: Go to **Study**
 
 ---
-*Created for life-long learners who value their data and their time.*
+
+"Science is nothing but trained and organized common sense." — Thomas Huxley.
+
